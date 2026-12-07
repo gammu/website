@@ -1,13 +1,98 @@
 """Tests for sitemaps."""
 
+import os
+from runpy import run_module
+from unittest.mock import patch
 from xml.etree import ElementTree as ET
 
 from django.contrib.sites.models import Site
+from django.core.exceptions import ImproperlyConfigured
 from django.core.management import call_command
-from django.test import TestCase
+from django.test import SimpleTestCase, TestCase
 from django.utils.translation import override
 
 from news.models import Category
+
+
+class ContainerSettingsTest(SimpleTestCase):
+    def test_requires_a_runtime_secret(self):
+        with (
+            patch.dict(os.environ, {}, clear=True),
+            self.assertRaisesMessage(ImproperlyConfigured, "Set DJANGO_SECRET_KEY."),
+        ):
+            run_module("container_settings")
+
+    def test_sqlite_and_plain_http_defaults(self):
+        with patch.dict(
+            os.environ, {"DJANGO_SECRET_KEY": "container-test-key"}, clear=True
+        ):
+            settings = run_module("container_settings")
+
+        self.assertFalse(settings["DEBUG"])
+        self.assertFalse(settings["SESSION_COOKIE_SECURE"])
+        self.assertIsNone(settings["SECURE_PROXY_SSL_HEADER"])
+        self.assertNotIn("debug_toolbar", settings["INSTALLED_APPS"])
+        self.assertEqual(settings["DATABASES"]["default"]["NAME"], "/data/db/wammu.db")
+
+    def test_postgresql_and_https_proxy_settings(self):
+        environment = {
+            "DJANGO_SECRET_KEY": "container-test-key",
+            "DJANGO_ALLOWED_HOSTS": "wammu.eu cs.wammu.eu",
+            "DJANGO_CSRF_TRUSTED_ORIGINS": "https://wammu.eu",
+            "WAMMU_HTTPS": "1",
+            "WAMMU_DB_ENGINE": "postgresql",
+            "WAMMU_DB_HOST": "database",
+            "WAMMU_DB_NAME": "wammu",
+            "WAMMU_DB_USER": "django",
+            "WAMMU_DB_PASSWORD": "test-password",
+        }
+        with patch.dict(os.environ, environment, clear=True):
+            settings = run_module("container_settings")
+
+        self.assertEqual(
+            settings["ALLOWED_HOSTS"],
+            ["localhost", "127.0.0.1", "wammu.eu", "cs.wammu.eu"],
+        )
+        self.assertEqual(settings["CSRF_TRUSTED_ORIGINS"], ["https://wammu.eu"])
+        self.assertTrue(settings["SESSION_COOKIE_SECURE"])
+        self.assertTrue(settings["CSRF_COOKIE_SECURE"])
+        self.assertEqual(
+            settings["SECURE_PROXY_SSL_HEADER"], ("HTTP_X_FORWARDED_PROTO", "https")
+        )
+        self.assertEqual(
+            settings["DATABASES"]["default"],
+            {
+                "ENGINE": "django.db.backends.postgresql",
+                "PORT": "5432",
+                "HOST": "database",
+                "NAME": "wammu",
+                "USER": "django",
+                "PASSWORD": "test-password",
+            },
+        )
+
+    def test_postgresql_requires_connection_settings(self):
+        environment = {
+            "DJANGO_SECRET_KEY": "container-test-key",
+            "WAMMU_DB_ENGINE": "postgresql",
+        }
+        with (
+            patch.dict(os.environ, environment, clear=True),
+            self.assertRaisesMessage(
+                ImproperlyConfigured,
+                "Set WAMMU_DB_NAME, WAMMU_DB_USER, WAMMU_DB_PASSWORD, WAMMU_DB_HOST.",
+            ),
+        ):
+            run_module("container_settings")
+
+    def test_health_endpoint_checks_host_without_accessing_the_database(self):
+        with self.settings(ALLOWED_HOSTS=["127.0.0.1"]):
+            response = self.client.get("/healthz", headers={"host": "127.0.0.1"})
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.headers["Content-Type"], "text/plain")
+            self.assertEqual(response.content, b"ok\n")
+            rejected = self.client.get("/healthz", headers={"host": "example.org"})
+            self.assertEqual(rejected.status_code, 400)
 
 
 class BootstrapSiteTest(TestCase):
@@ -51,6 +136,14 @@ class BootstrapSiteTest(TestCase):
 
 
 class SiteLocaleTest(TestCase):
+    def test_favicon_uses_the_public_media_url(self):
+        self.assertRedirects(
+            self.client.get("/favicon.ico"),
+            "/media/favicon.ico",
+            status_code=301,
+            fetch_redirect_response=False,
+        )
+
     def test_site_domains_select_the_language(self):
         Site.objects.create(name="Wammu Czech", domain="cs.wammu.eu")
         with override("en"):

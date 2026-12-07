@@ -11,7 +11,8 @@ class SiteLocaleMiddleware:
         # Code to be executed for each request before
         # the view (and later middleware) are called.
 
-        self.process_request(request)
+        if request.path_info != "/healthz":
+            self.process_request(request)
 
         return self.get_response(request)
 

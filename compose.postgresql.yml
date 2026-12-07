@@ -1,0 +1,34 @@
+x-postgresql: &postgresql
+  WAMMU_DB_ENGINE: postgresql
+  WAMMU_DB_HOST: postgres
+  WAMMU_DB_NAME: wammu
+  WAMMU_DB_USER: wammu
+  WAMMU_DB_PASSWORD: ${WAMMU_DB_PASSWORD:?Set WAMMU_DB_PASSWORD}
+  WAMMU_DB_PORT: '5432'
+
+services:
+  postgres:
+    image: postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
+    environment:
+      POSTGRES_DB: wammu
+      POSTGRES_USER: wammu
+      POSTGRES_PASSWORD: ${WAMMU_DB_PASSWORD:?Set WAMMU_DB_PASSWORD}
+    healthcheck:
+      test: [CMD, pg_isready, -U, wammu, -d, wammu]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+    volumes:
+    - postgres:/var/lib/postgresql
+
+  migrate:
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment: *postgresql
+
+  web:
+    environment: *postgresql
+
+volumes:
+  postgres:

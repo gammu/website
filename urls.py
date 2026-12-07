@@ -2,8 +2,8 @@ import datetime as dt
 import os
 
 import django.contrib.sitemaps.views
-import django.views.static
 from django.conf import settings
+from django.conf.urls.static import static
 from django.contrib import admin
 from django.contrib.sitemaps import GenericSitemap, Sitemap
 from django.urls import include, path, re_path
@@ -114,6 +114,11 @@ sitemaps = {
 }
 
 urlpatterns = [
+    path("healthz", wammu.views.health, name="health"),
+    path(
+        "favicon.ico",
+        RedirectView.as_view(url=f"{settings.MEDIA_URL}favicon.ico", permanent=True),
+    ),
     path("", wammu.views.index, name="home"),
     path("gammu/", wammu.views.gammu, name="gammu"),
     path("smsd/", wammu.views.smsd, name="smsd"),
@@ -233,7 +238,6 @@ urlpatterns = [
     re_path(r"^api/pad/padmap.txt$", downloads.views.padmap),
     # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
     path("admin/", admin.site.urls),
-    # Media files are only served by Django in development; in production use a proper web server.
     # Donations
     path("donate/", donate.views.donate),
     path("donate/thanks/", donate.views.thanks),
@@ -321,6 +325,8 @@ urlpatterns = [
     path("cz/", RedirectView.as_view(url="https://cs.wammu.eu/", permanent=True)),
     path("es/", RedirectView.as_view(url="https://es.wammu.eu/", permanent=True)),
 ]
+urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+
 if settings.DEBUG and "debug_toolbar" in settings.INSTALLED_APPS:
     import debug_toolbar
 

@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.contrib.sites.models import Site
+from django.http import HttpResponse
 from django.shortcuts import render
 
 from downloads.models import get_latest_releases
@@ -125,6 +126,10 @@ def libgammu(request):
 
 def static(request, page):
     return render(request, page)
+
+
+def health(request):
+    return HttpResponse("ok\n", content_type="text/plain")
 
 
 def robots(request):

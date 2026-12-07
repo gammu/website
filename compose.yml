@@ -1,0 +1,37 @@
+x-wammu: &wammu
+  image: ${WAMMU_IMAGE:-wammu-website:local}
+  environment:
+    DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Set DJANGO_SECRET_KEY}
+    DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-}
+    DJANGO_CSRF_TRUSTED_ORIGINS: ${DJANGO_CSRF_TRUSTED_ORIGINS:-}
+    WAMMU_HTTPS: ${WAMMU_HTTPS:-0}
+    WAMMU_DB_ENGINE: ${WAMMU_DB_ENGINE:-sqlite3}
+    WAMMU_DB_HOST: ${WAMMU_DB_HOST:-}
+    WAMMU_DB_NAME: ${WAMMU_DB_NAME:-}
+    WAMMU_DB_USER: ${WAMMU_DB_USER:-}
+    WAMMU_DB_PASSWORD: ${WAMMU_DB_PASSWORD:-}
+    WAMMU_DB_PORT: ${WAMMU_DB_PORT:-}
+    ROLLBAR_ACCESS_TOKEN: ${ROLLBAR_ACCESS_TOKEN:-}
+  volumes:
+  - sqlite:/data/db
+  - media:/data/media
+
+services:
+  migrate:
+    <<: *wammu
+    build: .
+    command: [sh, -ec, python manage.py migrate --noinput && python manage.py bootstrap_site]
+    healthcheck:
+      disable: true
+
+  web:
+    <<: *wammu
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+    - 127.0.0.1:${WAMMU_PORT:-8000}:8000
+
+volumes:
+  sqlite:
+  media:
