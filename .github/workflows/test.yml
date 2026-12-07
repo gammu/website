@@ -11,14 +11,7 @@ jobs:
 
   test:
     runs-on: ubuntu-26.04
-    strategy:
-      matrix:
-        python-version:
-        - '3.11'
-        - '3.12'
-        - '3.13'
-        - '3.14'
-    name: Python ${{ matrix.python-version }}
+    name: Python (project default)
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -27,9 +20,7 @@ jobs:
     - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
         version: 0.13.12
-        python-version: ${{ matrix.python-version }}
         enable-cache: true
-        cache-suffix: ${{ matrix.python-version }}
     - name: Install gettext
       run: |
         sudo apt-get update
@@ -46,7 +37,7 @@ jobs:
       run: uv run --no-sync coverage xml
     - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
       with:
-        name: Python ${{ matrix.python-version }}
+        name: Python project default
 
   release-tests:
     runs-on: ubuntu-26.04

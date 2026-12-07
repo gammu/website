@@ -31,7 +31,7 @@ def render_screenshots(request, objects, template):
 
     try:
         screenshots = paginator.page(page)
-    except (EmptyPage, InvalidPage):
+    except EmptyPage, InvalidPage:
         screenshots = paginator.page(1)
 
     return render(

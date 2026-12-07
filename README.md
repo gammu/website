@@ -8,8 +8,9 @@ Website for Gammu and Wammu, running at <https://wammu.eu/>.
 
 ## Local development
 
-Install uv and GNU gettext, then run these commands from the repository root.
-uv uses the Python version in `.python-version` by default.
+The website supports the Python minor version in `.python-version`. uv uses
+that version by default. Install uv and GNU gettext, then run these commands
+from the repository root.
 
 ```sh
 uv sync --locked

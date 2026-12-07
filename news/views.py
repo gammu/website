@@ -46,7 +46,7 @@ def render_news(request, objects, template):
 
     try:
         news = paginator.page(page)
-    except (EmptyPage, InvalidPage):
+    except EmptyPage, InvalidPage:
         news = paginator.page(1)
 
     return render(

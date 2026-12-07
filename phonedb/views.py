@@ -120,7 +120,7 @@ def search(request, featurename=None):
 
     try:
         phones = paginator.page(page)
-    except (EmptyPage, InvalidPage):
+    except EmptyPage, InvalidPage:
         phones = paginator.page(1)
 
     return render(
@@ -158,7 +158,7 @@ def review(request):
 
     try:
         phones = paginator.page(page)
-    except (EmptyPage, InvalidPage):
+    except EmptyPage, InvalidPage:
         phones = paginator.page(1)
 
     return render(
@@ -192,7 +192,7 @@ def vendor(request, vendorname):
 
     try:
         phones = paginator.page(page)
-    except (EmptyPage, InvalidPage):
+    except EmptyPage, InvalidPage:
         phones = paginator.page(1)
 
     return render(
@@ -331,7 +331,7 @@ def create_wammu(request):  # noqa: C901
 
     try:
         phone.vendor = Vendor.objects.get(pk=int(request.POST["manufacturer"]))
-    except (KeyError, ValueError, Vendor.DoesNotExist):
+    except KeyError, ValueError, Vendor.DoesNotExist:
         invalid.append("vendor")
 
     try:
@@ -343,7 +343,7 @@ def create_wammu(request):  # noqa: C901
 
     try:
         phone.connection = Connection.objects.get(name=request.POST["connection"])
-    except (KeyError, Connection.DoesNotExist):
+    except KeyError, Connection.DoesNotExist:
         invalid.append("connection")
 
     try:
@@ -463,7 +463,7 @@ def create(request, vendorname=None):
             else:
                 vendor = Vendor.objects.get(slug=request.GET["vendor"])
             initial["vendor"] = vendor.pk
-        except (KeyError, Vendor.DoesNotExist, Vendor.MultipleObjectsReturned):
+        except KeyError, Vendor.DoesNotExist, Vendor.MultipleObjectsReturned:
             pass
         with contextlib.suppress(Exception):
             initial["name"] = request.GET["name"]
