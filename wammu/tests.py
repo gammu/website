@@ -4,8 +4,22 @@ from xml.etree import ElementTree as ET
 
 from django.contrib.sites.models import Site
 from django.test import TestCase
+from django.utils.translation import override
 
 from news.models import Category
+
+
+class SiteLocaleTest(TestCase):
+    def test_site_domains_select_the_language(self):
+        Site.objects.create(name="Wammu Czech", domain="cs.wammu.eu")
+        with override("en"):
+            localized = self.client.get("/", headers={"host": "cs.wammu.eu"})
+            self.assertContains(localized, '<html lang="cs">')
+            self.assertContains(localized, 'href="https://wammu.eu/"')
+
+            fallback = self.client.get("/", headers={"host": "wammu.eu"})
+            self.assertContains(fallback, '<html lang="en">')
+            self.assertContains(fallback, 'href="https://cs.wammu.eu/"')
 
 
 class SitemapTest(TestCase):

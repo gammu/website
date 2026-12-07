@@ -351,6 +351,30 @@ class GitHubAPITest(TestCase):
 
 
 class DownloadRenderingTest(TestCase):
+    def test_release_pages_and_pad_use_the_stable_download(self):
+        author = User.objects.create_user(username="releaser")
+        release = Release.objects.create(
+            author=author,
+            program="gammu",
+            version="1.2.3",
+            description="Stable Windows release",
+            post_news=False,
+        )
+        url = "https://github.com/gammu/gammu/releases/download/1.2.3/gammu-setup.exe"
+        Download.objects.create(
+            release=release, platform="win32", location=url, size=1024
+        )
+        for page in ("/download/gammu/", release.get_absolute_url()):
+            with self.subTest(page=page):
+                self.assertContains(self.client.get(page), f'href="{url}"')
+        self.assertEqual(self.client.get("/download/gammu/9.9.9/").status_code, 404)
+
+        response = self.client.get("/api/pad/gammu.xml")
+        self.assertEqual(response.status_code, 200)
+        pad = ET.fromstring(response.content)
+        self.assertEqual(pad.findtext(".//Program_Version"), "1.2.3")
+        self.assertEqual(pad.findtext(".//Primary_Download_URL"), url)
+
     def test_doap_uses_support_forum(self):
         namespace = {"doap": "http://usefulinc.com/ns/doap#"}
 
