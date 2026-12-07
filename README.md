@@ -15,6 +15,7 @@ uv uses the Python version in `.python-version` by default.
 uv sync --locked
 uv run --locked python manage.py compilemessages
 uv run --locked python manage.py migrate
+uv run --locked python manage.py bootstrap_site
 uv run --locked python manage.py runserver
 ```
 

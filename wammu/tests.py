@@ -3,10 +3,51 @@
 from xml.etree import ElementTree as ET
 
 from django.contrib.sites.models import Site
+from django.core.management import call_command
 from django.test import TestCase
 from django.utils.translation import override
 
 from news.models import Category
+
+
+class BootstrapSiteTest(TestCase):
+    def test_creates_missing_records_and_preserves_existing_records(self):
+        Category.objects.create(slug="gammu", title="Existing title")
+        Site.objects.create(domain="wammu.eu", name="Existing site")
+
+        with self.settings(
+            ALLOWED_HOSTS=["wammu.eu", "CS.WAMMU.EU", ".example.org", "*"]
+        ):
+            call_command("bootstrap_site")
+            call_command("bootstrap_site")
+
+        self.assertEqual(Category.objects.get(slug="gammu").title, "Existing title")
+        self.assertEqual(Category.objects.get(slug="wammu").title, "Wammu")
+        self.assertEqual(
+            Category.objects.get(slug="python-gammu").title, "python-gammu"
+        )
+        self.assertEqual(Site.objects.get(domain="wammu.eu").name, "Existing site")
+        self.assertTrue(Site.objects.filter(domain="cs.wammu.eu").exists())
+        self.assertFalse(Site.objects.filter(domain__in=[".example.org", "*"]).exists())
+
+    def test_product_pages_work_before_the_first_release_is_imported(self):
+        call_command("bootstrap_site")
+        for url in (
+            "/gammu/",
+            "/wammu/?version=1.0",
+            "/python-gammu/",
+            "/libgammu/",
+            "/smsd/",
+        ):
+            with self.subTest(url=url):
+                self.assertEqual(self.client.get(url).status_code, 200)
+
+        self.assertContains(
+            self.client.get("/wammu/?version=1.0"), "Thank you for using Wammu"
+        )
+        self.assertEqual(self.client.get("/api/pad/gammu.xml").status_code, 404)
+        self.assertEqual(self.client.get("/api/pad/python-gammu.xml").status_code, 404)
+        self.assertEqual(self.client.get("/api/doap/python-gammu.xml").status_code, 404)
 
 
 class SiteLocaleTest(TestCase):

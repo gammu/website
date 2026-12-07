@@ -17,7 +17,7 @@ def process_version_feedback(request):
         result["feedback"] = True
         version = request.GET["version"]
         last_rel = get_latest_releases("wammu")[0]
-        if last_rel.version != version:
+        if last_rel is not None and last_rel.version != version:
             result["update_release"] = last_rel
     return result
 

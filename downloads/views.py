@@ -9,6 +9,8 @@ from downloads.models import (
     get_program,
 )
 
+SYNDICATED_PROGRAMS = ("gammu", "wammu")
+
 
 def detail(request, program):
     if program not in (x[0] for x in PROGRAM_CHOICES):
@@ -65,7 +67,7 @@ def download(request):
 
 
 def doap(request, program):
-    if program not in (x[0] for x in PROGRAM_CHOICES):
+    if program not in SYNDICATED_PROGRAMS:
         msg = f"No such program {program}."
         raise Http404(msg)
 
@@ -83,20 +85,19 @@ def doap(request, program):
 
 
 def pad(request, program):
-    if program not in (x[0] for x in PROGRAM_CHOICES):
+    if program not in SYNDICATED_PROGRAMS:
         msg = f"No such program {program}."
         raise Http404(msg)
 
-    downloads = get_current_downloads(program)
+    (release, downloads), *_ = get_current_downloads(program)
 
-    release = downloads[0][0]
-    try:
-        download = downloads[0][1].filter(location__iendswith="setup.exe")[0]
-    except IndexError:
-        try:
-            download = downloads[0][1].filter(location__iendswith="windows.exe")[0]
-        except IndexError:
-            download = downloads[0][1].filter(location__iendswith=".zip")[0]
+    for suffix in ("setup.exe", "windows.exe", ".zip"):
+        download = downloads.filter(location__iendswith=suffix).first()
+        if download is not None:
+            break
+    else:
+        msg = f"No such download option {program}."
+        raise Http404(msg)
 
     return render(
         request,
