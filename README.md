@@ -33,6 +33,10 @@ compiler, pkg-config, and the Gammu development libraries before running
 `uv sync`. Update direct dependencies in `pyproject.toml`, run `uv lock`,
 and commit both files together.
 
+Renovate groups Python minor upgrades across `.python-version`,
+`pyproject.toml`, and the Docker base image. For a manual upgrade, update
+all three and regenerate `uv.lock` with `uv lock`.
+
 ## Container deployments
 
 Build from a clean checkout and start the site with Docker Compose on Linux

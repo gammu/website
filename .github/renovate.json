@@ -1,4 +1,34 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>WeblateOrg/meta:renovate"]
+  "extends": ["github>WeblateOrg/meta:renovate"],
+  "packageRules": [
+    {
+      "description": "Keep the local Python and Docker tags at minor-version precision",
+      "matchManagers": ["dockerfile", "pyenv"],
+      "matchDatasources": ["docker"],
+      "matchDepNames": ["python"],
+      "allowedVersions": "/^{{major}}\\.({{minor}}|{{add minor 1}})(-slim-bookworm)?$/"
+    },
+    {
+      "description": "Use the same Docker release tags for the project Python constraint",
+      "matchManagers": ["pep621"],
+      "matchDepTypes": ["requires-python"],
+      "matchDepNames": ["python"],
+      "overrideDatasource": "docker",
+      "allowedVersions": "/^{{major}}\\.({{minor}}|{{add minor 1}})$/",
+      "pinDigests": false,
+      "rangeStrategy": "replace"
+    },
+    {
+      "description": "Propose Python minor upgrades only when all runtime pins can move together",
+      "matchManagers": ["dockerfile", "pep621", "pyenv"],
+      "matchDepNames": ["python"],
+      "matchUpdateTypes": ["minor"],
+      "groupName": "Python runtime",
+      "groupSlug": "python-runtime",
+      "additionalBranchPrefix": "",
+      "minimumGroupSize": 3,
+      "automerge": false
+    }
+  ]
 }
