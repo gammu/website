@@ -7,6 +7,7 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.contrib.sitemaps import GenericSitemap, Sitemap
 from django.urls import include, path, re_path
+from django.views.decorators.cache import cache_control
 from django.views.generic import RedirectView
 
 import donate.views
@@ -117,7 +118,9 @@ urlpatterns = [
     path("healthz", wammu.views.health, name="health"),
     path(
         "favicon.ico",
-        RedirectView.as_view(url=f"{settings.MEDIA_URL}favicon.ico", permanent=True),
+        cache_control(public=True, max_age=30 * 24 * 60 * 60)(
+            RedirectView.as_view(url=f"{settings.MEDIA_URL}favicon.ico", permanent=True)
+        ),
     ),
     path("", wammu.views.index, name="home"),
     path("gammu/", wammu.views.gammu, name="gammu"),

@@ -136,13 +136,15 @@ class BootstrapSiteTest(TestCase):
 
 
 class SiteLocaleTest(TestCase):
-    def test_favicon_uses_the_public_media_url(self):
+    def test_favicon_redirect_is_permanent_and_cacheable(self):
+        response = self.client.get("/favicon.ico")
         self.assertRedirects(
-            self.client.get("/favicon.ico"),
+            response,
             "/media/favicon.ico",
             status_code=301,
             fetch_redirect_response=False,
         )
+        self.assertEqual(response.headers["Cache-Control"], "public, max-age=2592000")
 
     def test_site_domains_select_the_language(self):
         Site.objects.create(name="Wammu Czech", domain="cs.wammu.eu")
