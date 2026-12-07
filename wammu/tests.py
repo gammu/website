@@ -135,17 +135,58 @@ class BootstrapSiteTest(TestCase):
         self.assertEqual(self.client.get("/api/doap/python-gammu.xml").status_code, 404)
 
 
-class SiteLocaleTest(TestCase):
-    def test_favicon_redirect_is_permanent_and_cacheable(self):
-        response = self.client.get("/favicon.ico")
-        self.assertRedirects(
-            response,
-            "/media/favicon.ico",
-            status_code=301,
-            fetch_redirect_response=False,
-        )
-        self.assertEqual(response.headers["Cache-Control"], "public, max-age=2592000")
+class LegacyRedirectTest(TestCase):
+    def test_image_redirects_are_permanent_and_cacheable(self):
+        for source, destination in (
+            ("/favicon.ico", "/media/favicon.ico"),
+            ("/wammu-32x32.png?v=2", "/static/images/wammu-32x32.png?v=2"),
+            ("/screenshots/wammu.png", "/media/screenshots/wammu.png"),
+            (
+                "/screenshots/archive/image%3F%23.jpg?a=1&a=2",
+                "/media/screenshots/archive/image%3F%23.jpg?a=1&a=2",
+            ),
+        ):
+            with self.subTest(source=source):
+                response = self.client.get(source)
+                self.assertEqual(response.status_code, 301)
+                self.assertEqual(response.headers["Location"], destination)
+                self.assertEqual(
+                    response.headers["Cache-Control"], "public, max-age=2592000"
+                )
 
+    def test_only_legacy_screenshot_image_extensions_redirect(self):
+        self.assertEqual(self.client.get("/screenshots/").status_code, 200)
+        for source in ("/screenshots/wammu.jpeg", "/screenshots/wammu.PNG"):
+            with self.subTest(source=source):
+                response = self.client.get(source)
+                self.assertEqual(response.headers["Location"], f"{source}/")
+                self.assertNotIn("Cache-Control", response.headers)
+
+    def test_documentation_redirects_go_directly_to_the_final_destination(self):
+        for source, destination, status in (
+            ("/docs/devel/docs/", "", 301),
+            ("/docs/devel/docs/smsd/mysql.html", "smsd/mysql.html", 301),
+            ("/docs/devel/python", "python/", 302),
+            ("/docs/devel/python/old.html", "python/", 302),
+            ("/docs/manual", "", 302),
+            ("/docs/manual/", "", 302),
+            ("/docs/manual/example/a%3F%23.html", "example/a%3F%23.html", 302),
+            ("/docs/pdf/gammu.pdf", "gammu.pdf", 302),
+            ("/docs/devel/api/", "c/api.html", 301),
+            ("/docs/devel/api/group__Gammu.html", "c/api.html", 301),
+            ("/docs/devel/internals", "internal/", 301),
+            ("/docs/devel/internals/files.html", "internal/", 301),
+        ):
+            with self.subTest(source=source):
+                response = self.client.get(f"{source}?lang=en&lang=cs")
+                self.assertEqual(response.status_code, status)
+                self.assertEqual(
+                    response.headers["Location"],
+                    f"https://docs.gammu.org/{destination}?lang=en&lang=cs",
+                )
+
+
+class SiteLocaleTest(TestCase):
     def test_site_domains_select_the_language(self):
         Site.objects.create(name="Wammu Czech", domain="cs.wammu.eu")
         with override("en"):

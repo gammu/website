@@ -60,7 +60,8 @@ grep -Fq 'name="username"' <<< "$login_page"
 fetch "$base_url/gammu/" --output /dev/null
 fetch "$base_url/tools/pdu-encode/" --output /dev/null
 fetch "$base_url/favicon.ico" --location --output /dev/null
-fetch "$base_url/media/screenshots/wammu.180x120.png" --output /dev/null
+fetch "$base_url/wammu-32x32.png" --location --output /dev/null
+fetch "$base_url/screenshots/wammu.180x120.png" --location --output /dev/null
 
 compose exec -T web python manage.py shell -v 0 <<PYTHON
 from io import BytesIO

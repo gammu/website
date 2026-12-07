@@ -1,12 +1,15 @@
 import datetime as dt
 import os
+from urllib.parse import quote
 
 import django.contrib.sitemaps.views
 from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.contrib.sitemaps import GenericSitemap, Sitemap
+from django.templatetags.static import static as static_asset_url
 from django.urls import include, path, re_path
+from django.utils.functional import lazy
 from django.views.decorators.cache import cache_control
 from django.views.generic import RedirectView
 
@@ -114,12 +117,40 @@ sitemaps = {
     "pages": PagesSitemap(),
 }
 
+
+class LegacyPathRedirect(RedirectView):
+    def get_redirect_url(self, *args, suffix="", **kwargs):
+        return super().get_redirect_url(*args, suffix=quote(suffix), **kwargs)
+
+
+cache_image_redirect = cache_control(public=True, max_age=30 * 24 * 60 * 60)
+
 urlpatterns = [
     path("healthz", wammu.views.health, name="health"),
     path(
         "favicon.ico",
-        cache_control(public=True, max_age=30 * 24 * 60 * 60)(
+        cache_image_redirect(
             RedirectView.as_view(url=f"{settings.MEDIA_URL}favicon.ico", permanent=True)
+        ),
+    ),
+    path(
+        "wammu-32x32.png",
+        cache_image_redirect(
+            RedirectView.as_view(
+                url=lazy(static_asset_url, str)("images/wammu-32x32.png"),
+                permanent=True,
+                query_string=True,
+            )
+        ),
+    ),
+    re_path(
+        r"^screenshots/(?P<suffix>.*\.(?:png|jpg))$",
+        cache_image_redirect(
+            LegacyPathRedirect.as_view(
+                url=f"{settings.MEDIA_URL}screenshots/%(suffix)s",
+                permanent=True,
+                query_string=True,
+            )
         ),
     ),
     path("", wammu.views.index, name="home"),
@@ -162,6 +193,34 @@ urlpatterns = [
     ),
     path("contribute/wanted/", wammu.views.static, {"page": "contribute/wanted.html"}),
     path("docs/", wammu.views.static, {"page": "docs/index.html"}),
+    re_path(
+        r"^docs/devel/docs(?:/(?P<suffix>.*))?$",
+        LegacyPathRedirect.as_view(
+            url="https://docs.gammu.org/%(suffix)s", permanent=True, query_string=True
+        ),
+    ),
+    re_path(
+        r"^docs/devel/python.*$",
+        RedirectView.as_view(url="https://docs.gammu.org/python/", query_string=True),
+    ),
+    re_path(
+        r"^docs/(?:manual|pdf)(?:/(?P<suffix>.*))?$",
+        LegacyPathRedirect.as_view(
+            url="https://docs.gammu.org/%(suffix)s", query_string=True
+        ),
+    ),
+    re_path(
+        r"^docs/devel/api(?:/.*)?$",
+        RedirectView.as_view(
+            url="https://docs.gammu.org/c/api.html", permanent=True, query_string=True
+        ),
+    ),
+    re_path(
+        r"^docs/devel/internals(?:/.*)?$",
+        RedirectView.as_view(
+            url="https://docs.gammu.org/internal/", permanent=True, query_string=True
+        ),
+    ),
     path("s60/", wammu.views.static, {"page": "s60.html"}),
     path("tools/", wammu.views.static, {"page": "tools/index.html"}),
     path("tools/pdu-encode/", tools.views.pduencode, name="pduencode"),
