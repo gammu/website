@@ -1,5 +1,0 @@
-Django==5.2.20
-Markdown==3.11.4
-Pillow==13.0.0
-python-gammu==3.5.1
-rollbar==1.5.0

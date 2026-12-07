@@ -1,3 +1,22 @@
+[dependency-groups]
+debug = ["django-debug-toolbar==8.0.0"]
+dev = [{include-group = "debug"}, {include-group = "lint"}, {include-group = "test"}]
+lint = ["pre-commit==4.7.0"]
+test = ["coverage==7.18.0"]
+
+[project]
+dependencies = [
+  "django==5.2.20",
+  "markdown==3.11.4",
+  "pillow==13.0.0",
+  "python-gammu==3.5.1",
+  "rollbar==1.5.0"
+]
+description = "The Gammu and Wammu website"
+name = "wammu-website"
+requires-python = ">=3.11,<3.15"
+version = "0"
+
 [tool.isort]
 profile = "black"
 
@@ -56,3 +75,6 @@ select = ["ALL"]
 
 [tool.ruff.lint.mccabe]
 max-complexity = 16
+
+[tool.uv]
+package = false
