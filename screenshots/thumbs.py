@@ -48,12 +48,11 @@ def generate_thumb(img, thumb_size, format):  # noqa: D417, A002
         image2 = image.crop((xnewsize, ynewsize, xsize - xnewsize, ysize - ynewsize))
         # load is necessary after crop
         image2.load()
-        # thumbnail of the cropped image (with ANTIALIAS to make it look better)
-        image2.thumbnail(thumb_size, Image.ANTIALIAS)
+        image2.thumbnail(thumb_size, Image.Resampling.LANCZOS)
     else:
         # not quad
         image2 = image
-        image2.thumbnail(thumb_size, Image.ANTIALIAS)
+        image2.thumbnail(thumb_size, Image.Resampling.LANCZOS)
 
     io = BytesIO()
     # PNG and GIF are the same, JPG is JPEG
