@@ -48,8 +48,17 @@ jobs:
       with:
         name: Python ${{ matrix.python-version }}
 
+  release-tests:
+    runs-on: ubuntu-26.04
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      with:
+        persist-credentials: false
+    - run: python3 -m unittest discover -s .github/scripts
+
   container:
-    needs: [lint, test]
+    needs: [lint, test, release-tests]
     runs-on: ubuntu-26.04
 
     steps:

@@ -54,8 +54,8 @@ from the image. Back up the database and media together. To move an existing
 SQLite site, stop its writers, restore a consistent database backup to
 `/data/db/wammu.db`, and copy its public media to `/data/media` before
 starting the new web service. Preserve the paths relative to `/media/`.
-Bind-mounted directories and restored SQLite files must be writable by UID
-10001. Granian serves the media directory publicly.
+The runtime user, UID 10001, needs write access to bind-mounted directories
+and restored SQLite files. Granian serves the media directory publicly.
 
 For a Compose-managed PostgreSQL server, set `WAMMU_DB_PASSWORD` and use both
 Compose files for all lifecycle commands. When restoring a PostgreSQL backup,
@@ -81,7 +81,32 @@ proxy, preserve the original `Host`, overwrite `X-Forwarded-Proto`, and set
 The container health check expects HTTP 200 and a body of `ok` followed by a
 newline at `/healthz`. Monitor a database-backed page such as `/` as well.
 
-## Release synchronization
+## Website releases
+
+Each successful push to `master` publishes the image that passed the SQLite
+and PostgreSQL smoke tests to `ghcr.io/gammu/website:sha-<full-commit-sha>`.
+Create the `ghcr-publish` GitHub environment and allow deployments from
+`master` only. Set the GHCR package visibility to public if deployments need
+anonymous pulls.
+
+The **Release** workflow runs on Sundays at 10:00 UTC. For an on-demand
+release, wait for **Test and publish** to pass on `master`, then select
+**Actions → Release → Run workflow** on `master`. GitHub uses
+`vYEAR.MONTH.RELEASE` and GHCR uses the same version without `v`. The month
+is in UTC and the counter starts at zero. Rerun a failed workflow to resume
+its selected version and image digest.
+
+To upgrade an existing deployment, back up the database and media, set
+`WAMMU_IMAGE` to the digest-qualified reference in the GitHub release, then
+run the following with the same Compose files and environment as the
+existing deployment.
+
+```sh
+docker compose pull
+docker compose up --wait --no-build
+```
+
+## Upstream release synchronization
 
 Run `./manage.py sync_github_releases` from cron to import new stable Gammu,
 python-gammu, and Wammu releases from GitHub. The command can use an optional
