@@ -1,11 +1,6 @@
 name: Pre-commit check
 
-on:
-  push:
-    branches-ignore:
-    - dependabot/**
-    - weblate
-  pull_request:
+on: workflow_call
 
 permissions:
   contents: read
