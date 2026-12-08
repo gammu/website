@@ -5,6 +5,7 @@ from runpy import run_module
 from unittest.mock import patch
 from xml.etree import ElementTree as ET
 
+from django.contrib.auth.models import User
 from django.contrib.sites.models import Site
 from django.core.exceptions import ImproperlyConfigured
 from django.core.management import call_command
@@ -136,6 +137,9 @@ class BootstrapSiteTest(TestCase):
 
 
 class LegacyRedirectTest(TestCase):
+    def test_retired_search_url_redirects_to_home(self):
+        self.assertRedirects(self.client.get("/search/"), "/", status_code=301)
+
     def test_image_redirects_are_permanent_and_cacheable(self):
         for source, destination in (
             ("/favicon.ico", "/media/favicon.ico"),
@@ -225,8 +229,87 @@ class SitemapTest(TestCase):
         self.assertNotContains(response, "/support/lists/")
         self.assertNotContains(response, "/support/online/")
 
+    def test_download_sitemap_uses_canonical_product_urls(self):
+        response = self.client.get("/sitemap-pages.xml")
+        self.assertEqual(response.status_code, 200)
+        sitemap = ET.fromstring(response.content)
+        locations = sitemap.findall(
+            ".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc"
+        )
+        self.assertEqual(
+            {location.text for location in locations if "/download" in location.text},
+            {
+                "http://testserver/download/gammu/",
+                "http://testserver/download/python-gammu/",
+                "http://testserver/download/wammu/",
+            },
+        )
+
+
+class NavigationTest(TestCase):
+    def test_retired_search_is_absent_from_footer_and_error_pages(self):
+        Site.objects.create(domain="wammu.eu")
+        Site.objects.create(domain="cs.wammu.eu")
+        self.client.force_login(
+            User.objects.create_user(username="staff", is_staff=True)
+        )
+        for host, forbidden, missing in (
+            (
+                "wammu.eu",
+                "You do not have permission to view this page.",
+                "The page you are looking for was not found.",
+            ),
+            (
+                "cs.wammu.eu",
+                "K zobrazení této stránky nemáte oprávnění.",
+                "Požadovaná stránka nebyla nalezena.",
+            ),
+        ):
+            with self.subTest(host=host):
+                home = self.client.get("/", headers={"host": host})
+                self.assertNotContains(home, 'href="/search/"')
+                denied = self.client.get("/admin/auth/user/", headers={"host": host})
+                self.assertContains(denied, forbidden, status_code=403)
+                self.assertNotContains(denied, 'href="/search/"', status_code=403)
+                not_found = self.client.get("/missing-page/", headers={"host": host})
+                self.assertContains(not_found, missing, status_code=404)
+                self.assertNotContains(not_found, 'href="/search/"', status_code=404)
+
 
 class SupportPagesTest(TestCase):
+    def test_documentation_and_contribution_pages_link_directly(self):
+        call_command("bootstrap_site")
+        links = {
+            "/docs/": (
+                'href="https://docs.gammu.org/">The Gammu Manual',
+                'href="https://docs.gammu.org/faq/"><strong>Frequently Asked Questions',
+            ),
+            "/libgammu/": (
+                'href="https://docs.gammu.org/c/api.html">API documentation',
+                'href="https://docs.gammu.org/internal/">internal documentation',
+            ),
+            "/python-gammu/": (
+                'href="https://docs.gammu.org/python/">API documentation',
+                'href="https://docs.gammu.org/c/api.html">libGammu documentation',
+            ),
+            "/contribute/code/": (
+                'href="https://docs.gammu.org/project/roadmap.html">roadmap',
+                'href="https://github.com/gammu/gammu/actions">GitHub Actions',
+            ),
+            "/contribute/translate/": (
+                'href="https://www.po4a.org/">po4a',
+                'href="https://docs.weblate.org/en/latest/user/glossary.html">glossary',
+            ),
+        }
+        for page, targets in links.items():
+            with self.subTest(page=page):
+                response = self.client.get(page)
+                for target in targets:
+                    self.assertContains(response, target)
+                self.assertNotContains(response, 'href="/docs/devel/')
+                self.assertNotContains(response, 'href="/docs/roadmap/"')
+                self.assertNotContains(response, "https://docs.gammu.org//")
+
     def test_community_page(self):
         response = self.client.get("/support/community/")
 

@@ -351,6 +351,64 @@ class GitHubAPITest(TestCase):
 
 
 class DownloadRenderingTest(TestCase):
+    def test_index_and_detail_pages_share_current_distribution_links(self):
+        packages = {"gammu": "gammu", "python-gammu": "python3-gammu", "wammu": None}
+        author = User.objects.create_user(username="releaser")
+        for program in packages:
+            release = Release.objects.create(
+                author=author,
+                program=program,
+                version="1.2.3",
+                description="Stable release",
+                post_news=False,
+            )
+            Download.objects.create(
+                release=release,
+                platform="source",
+                location=f"/{program}/releases/{program}-1.2.3.tar.gz",
+                size=1024,
+            )
+
+        index = self.client.get("/download/")
+        for program, package in packages.items():
+            with self.subTest(program=program):
+                detail = self.client.get(f"/download/{program}/")
+                self.assertContains(
+                    index,
+                    f'href="/download/{program}/">Download sources or Windows binaries',
+                )
+                for response in (index, detail):
+                    self.assertContains(
+                        response, 'href="https://madb.mageialinux-online.org/"'
+                    )
+                    self.assertContains(
+                        response,
+                        f'href="https://software.opensuse.org/package/{program}"',
+                    )
+                    self.assertNotContains(response, "launchpad.net/~nijel/+archive/")
+                    self.assertNotContains(response, "madb.mageia.org/package/")
+                    self.assertNotContains(response, "src.fedoraproject.org/rpms/")
+                    if package:
+                        self.assertContains(
+                            response,
+                            f'href="https://packages.debian.org/search?keywords={package}"',
+                        )
+                        self.assertContains(
+                            response, f'href="https://packages.ubuntu.com/{package}"'
+                        )
+                        self.assertContains(
+                            response,
+                            f'href="https://packages.fedoraproject.org/pkgs/{program}/{package}/"',
+                        )
+                    else:
+                        self.assertNotContains(
+                            response, "packages.debian.org/search?keywords=wammu"
+                        )
+                        self.assertNotContains(response, "packages.ubuntu.com/wammu")
+                        self.assertNotContains(
+                            response, "packages.fedoraproject.org/pkgs/wammu/"
+                        )
+
     def test_release_pages_and_pad_use_the_stable_download(self):
         author = User.objects.create_user(username="releaser")
         release = Release.objects.create(

@@ -21,7 +21,7 @@ to spend much time on it.
 All Gammu, Wammu and this website use <a
 href="https://en.wikipedia.org/wiki/GNU_gettext">gettext</a> framework for
 translation of messages in user interface. In addition, Gammu uses gettext
-together with <a href="https://po4a.alioth.debian.org/">po4a</a> to translate
+together with <a href="https://www.po4a.org/">po4a</a> to translate
 documentation. There exists variety of tools which can handle gettext
 translations, so you can choose the one which fits your needs.
 {% endblocktrans %}
@@ -86,7 +86,10 @@ is two letter code of your translation.
 </p>
 
 <p>
-{% blocktrans with "https://hosted.weblate.org/dictionaries/gammu/" as url %}You should follow terminology as defined for your language in <a href="{{ url }}">dictionary for the project</a>. If it is not defined, you can help creating one!{% endblocktrans %}
+{% blocktrans with url="https://docs.weblate.org/en/latest/user/glossary.html" %}
+Use the terms shown in the Weblate editor’s <a href="{{ url }}">glossary</a> for your language.
+You can help by adding missing terms.
+{% endblocktrans %}
 </p>
 
 <h3>{% trans "What is Important?" %}</h3>

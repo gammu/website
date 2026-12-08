@@ -1,21 +1,20 @@
 {% load i18n %}
 <ul>
-<li><a href="/download/{{ program_name }}/">{% trans "Download sources or Windows binaries" %}</a></li>
-<li><a href="https://packages.debian.org/{{ program_name}}">
-    {% trans "Debian packages" %}
-    </a></li>
-<li><a href="https://packages.ubuntu.com/{{ program_name}}">
-    {% trans "Ubuntu packages" %}
-    </a></li>
-<li><a href="https://launchpad.net/~nijel/+archive/ppa">
-    {% trans "Ubuntu packages in PPA" %}
-    </a></li>
-<li><a href="https://src.fedoraproject.org/rpms/{{ program_name}}">
-    {% trans "Fedora packages" %}
-    </a></li>
-<li>
-    <a href="https://software.opensuse.org/package/{{ program_name }}">
-    {% trans "RPM packages (openSUSE, Fedora, Mageia, SLES, RHEL, CentOS)" %}
-    </a></li>
-<li><a href="/contribute/code/">{% trans "Development git snaphots and git access" %}</a></li>
+{% if show_download_links %}
+<li><a href="{% url 'downloads-detail' program=program_name %}">{% trans "Download sources or Windows binaries" %}</a></li>
+{% endif %}
+{% if program_name == "gammu" %}
+<li><a href="https://packages.debian.org/search?keywords=gammu">{% trans "Debian packages" %}</a></li>
+<li><a href="https://packages.ubuntu.com/gammu">{% trans "Ubuntu packages" %}</a></li>
+<li><a href="https://packages.fedoraproject.org/pkgs/gammu/gammu/">{% trans "Fedora packages" %}</a></li>
+{% elif program_name == "python-gammu" %}
+<li><a href="https://packages.debian.org/search?keywords=python3-gammu">{% trans "Debian packages" %}</a></li>
+<li><a href="https://packages.ubuntu.com/python3-gammu">{% trans "Ubuntu packages" %}</a></li>
+<li><a href="https://packages.fedoraproject.org/pkgs/python-gammu/python3-gammu/">{% trans "Fedora packages" %}</a></li>
+{% endif %}
+<li><a href="https://madb.mageialinux-online.org/">{% trans "Mageia package search" %}</a></li>
+<li><a href="https://software.opensuse.org/package/{{ program_name }}">{% trans "openSUSE packages" %}</a></li>
+{% if show_download_links %}
+<li><a href="/contribute/code/">{% trans "Development snapshots and Git access" %}</a></li>
+{% endif %}
 </ul>

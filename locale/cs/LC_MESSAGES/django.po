@@ -42,15 +42,13 @@ msgstr "%(program)s, testovací verze %(version)s"
 msgid "Permission Denied"
 msgstr "Přístup odmítnut"
 
-#: html/403.html:11 html/404.html:11
+#: html/403.html:10
 msgid ""
-"\n"
-"The page you are looking for was not found. Try choosing something from the\n"
-"navigation bellow or use <a href=\"/search/\">search facility</a>.\n"
+"You do not have permission to view this page. Use the main navigation to "
+"visit another page."
 msgstr ""
-"\n"
-"Požadovaná stránka nebyla nalezena. Zvolte jinou stránku z navigace níže\n"
-"nebo použijte <a href=\"/search/\">vyhledávání</a>.\n"
+"K zobrazení této stránky nemáte oprávnění. V hlavní navigaci vyberte jinou "
+"stránku."
 
 #: html/403.html:18 html/404.html:18
 msgid ""
@@ -65,6 +63,13 @@ msgstr ""
 #: html/404.html:4 html/404.html:8
 msgid "Page Not Found"
 msgstr "Stránka nebyla nalezena"
+
+#: html/404.html:10
+msgid ""
+"The page you are looking for was not found. Use the main navigation to visit "
+"another page."
+msgstr ""
+"Požadovaná stránka nebyla nalezena. V hlavní navigaci vyberte jinou stránku."
 
 #: html/500.html:4 html/500.html:8
 msgid "Server Error"

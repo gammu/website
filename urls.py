@@ -8,7 +8,7 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.contrib.sitemaps import GenericSitemap, Sitemap
 from django.templatetags.static import static as static_asset_url
-from django.urls import include, path, re_path
+from django.urls import include, path, re_path, reverse
 from django.utils.functional import lazy
 from django.views.decorators.cache import cache_control
 from django.views.generic import RedirectView
@@ -21,7 +21,7 @@ import phonedb.views
 import screenshots.views
 import tools.views
 import wammu.views
-from downloads.models import Release
+from downloads.models import PROGRAM_CHOICES, Release
 from news.feeds import AtomNewsFeed, RssNewsFeed
 from news.models import Entry
 from phonedb.feeds import AtomPhonesFeed, RssPhonesFeed
@@ -51,6 +51,10 @@ class PagesSitemap(Sitemap):
     changefreq = "weekly"
 
     def items(self):
+        download_pages = [
+            (reverse("downloads-detail", kwargs={"program": program}), None, 0.7)
+            for program, _label in PROGRAM_CHOICES
+        ]
         return [
             ("/", f"{settings.HTML_ROOT}/index.html", 1),
             ("/gammu/", f"{settings.HTML_ROOT}/gammu.html", 1),
@@ -89,9 +93,7 @@ class PagesSitemap(Sitemap):
             ),
             ("/docs/", f"{settings.HTML_ROOT}/docs/index.html", 0.9),
             ("/screenshots/", None, 0.8),
-            ("/downloads/gammu/", None, 0.7),
-            ("/downloads/python-gammu/", None, 0.7),
-            ("/downloads/wammu/", None, 0.7),
+            *download_pages,
             ("/links/", None, 0.4),
         ]
 

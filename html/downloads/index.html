@@ -23,25 +23,13 @@ more details.
 {% include "downloads/platformmessage.html" %}
 
 <h3><a href="/download/gammu/">{% trans "Download Gammu" %}</a></h3>
-{% with "gammu" as program_name %}
-{% with "Gammu" as program %}
-{% include "downloads/platformlinks.html" %}
-{% endwith %}
-{% endwith %}
+{% include "downloads/platformlinks.html" with program_name="gammu" show_download_links=True only %}
 
 <h3><a href="/download/python-gammu/">{% trans "Download python-gammu" %}</a></h3>
-{% with "python-gammu" as program_name %}
-{% with "python-gammu" as program %}
-{% include "downloads/platformlinks.html" %}
-{% endwith %}
-{% endwith %}
+{% include "downloads/platformlinks.html" with program_name="python-gammu" show_download_links=True only %}
 
 <h3><a href="/download/wammu/">{% trans "Download Wammu" %}</a></h3>
-{% with "wammu" as program_name %}
-{% with "Wammu" as program %}
-{% include "downloads/platformlinks.html" %}
-{% endwith %}
-{% endwith %}
+{% include "downloads/platformlinks.html" with program_name="wammu" show_download_links=True only %}
 
 <h3>{% trans "Syndication" %}</h3>
 <ul>
