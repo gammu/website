@@ -367,13 +367,17 @@ wheels = [
 
 [[package]]
 name = "python-gammu"
-version = "3.5.1"
+version = "3.5.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/84/db/a23d5c107f0d6fbd44a13bb9961adcacd55974fc9c31e69daec15c56449d/python_gammu-3.5.1.tar.gz", hash = "sha256:d6082d685983d898f9ab6b401b96a620857bf337bf07e38b80f6b8ab08fe459a", size = 159499, upload-time = "2026-10-20T07:33:53.898Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0b/7c/a18d4fbc8385fc588aad19264322cbb5244d79c532eba9430bdd9fdd6a2d/python_gammu-3.5.2.tar.gz", hash = "sha256:43a3af154e9d06b5617e9ecdfa14cf5e1d399043822f8b385244b45c11851b13", size = 159775, upload-time = "2026-12-08T16:04:32.388Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/62/d8/6baaafcd3703c55d7fa46372ed6c2eb00632c9e1633cda0b595e5b856833/python_gammu-3.5.1-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:349ff9d25bf31adb92ca0945d03b1fa12414ef167d147de9e3e15c1606f48016", size = 711014, upload-time = "2026-10-20T07:33:49.795Z" },
-    { url = "https://files.pythonhosted.org/packages/55/21/b5ef6069a79854dc9f5a739d78bf2de39d7a0c787e760bc27b5e5b480eff/python_gammu-3.5.1-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:2d0e1c2a9363fc06a70fd425ae00e54477865ec2bfe767f3205bbd55a6654f0f", size = 708316, upload-time = "2026-10-20T07:33:51.276Z" },
-    { url = "https://files.pythonhosted.org/packages/69/13/55951a6bd3cd1eeb39fb7ebf7ead449e09fdaa4c17a51b274a014e810597/python_gammu-3.5.1-cp314-cp314-win_amd64.whl", hash = "sha256:42feaab66d74a2f6b1b7aa29b62107ba5c0baf8ceff40331933b5959e11b5fef", size = 599898, upload-time = "2026-10-20T07:33:52.613Z" },
+    { url = "https://files.pythonhosted.org/packages/99/89/a6380477b7bbace48bf3fc4c8dabf3359defa4e7ed1374753ae68d404b61/python_gammu-3.5.2-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:a2a85da750d32f0f1a2fc6118ecc35d931e2b1393f80085ef0259751289c5215", size = 605825, upload-time = "2026-12-08T16:04:14.012Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/38/e941843ad077a9700cf6222d04f5eb9dd65962e2e58cbac2936a09291e79/python_gammu-3.5.2-cp314-cp314-macosx_11_0_x86_64.whl", hash = "sha256:084c8670397d8822e880af6805a11830d6016ffe4e13166f7cb7c83001a84490", size = 622997, upload-time = "2026-12-08T16:04:15.475Z" },
+    { url = "https://files.pythonhosted.org/packages/90/c3/cf14cdead15a0667659f438bbc056f65346c71fa317c5f5c6f3342522bf3/python_gammu-3.5.2-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:67d328181432b04203943e606b55c20ede203b0e5351fa56e257934051f24415", size = 716469, upload-time = "2026-12-08T16:04:16.813Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/0d/b87e6de3b22c851370af21db80ab9decd009827673ffbf5a1c5f9a772b8b/python_gammu-3.5.2-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:0a1f3f0973d63fa24ea2c81a5a2103063150bae9e4b869274377b533430587b1", size = 712669, upload-time = "2026-12-08T16:04:18.183Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/11/f6810a74e328a81f1559f97e502c02e5518ae3773970d4aaca33fbf55e2b/python_gammu-3.5.2-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:d6484e45c882ee15368e4c31b72eea5630d6714359bad94bca5e40f5540f6574", size = 715803, upload-time = "2026-12-08T16:04:19.481Z" },
+    { url = "https://files.pythonhosted.org/packages/34/ba/ebf2ae09174aa562c1a68e867aa4a757acff73779dab3f238ffa15152c12/python_gammu-3.5.2-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:0577daa80bf00f67601d15360c8b620c0e5f600ea7cc78b4f0c7ae15f57a16c5", size = 710783, upload-time = "2026-12-08T16:04:20.763Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/5c/d150bdbbbfc743797a3ad6fb64b2aaf608b5d214edf0693c15d400f8302d/python_gammu-3.5.2-cp314-cp314-win_amd64.whl", hash = "sha256:0478657d0d865fe7fbe06c073ea8b26606813563aa0b4c9fc7a6f5b7ba03cc76", size = 601734, upload-time = "2026-12-08T16:04:21.919Z" },
 ]
 
 [[package]]
@@ -509,7 +513,7 @@ requires-dist = [
     { name = "markdown", specifier = "==3.11.4" },
     { name = "pillow", specifier = "==13.0.0" },
     { name = "psycopg", extras = ["binary"], specifier = "==3.3.10" },
-    { name = "python-gammu", specifier = "==3.5.1" },
+    { name = "python-gammu", specifier = "==3.5.2" },
     { name = "rollbar", specifier = "==1.5.0" },
 ]
 
