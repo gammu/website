@@ -5,18 +5,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Wammu website\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: gammu-users@lists.sourceforge.net\n"
 "POT-Creation-Date: 2026-07-29 14:35+0200\n"
-"PO-Revision-Date: 2018-01-05 09:35+0000\n"
-"Last-Translator: Sebastian Rasmussen <sebras@gmail.com>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/gammu/website/sv/"
-">\n"
+"PO-Revision-Date: 2026-12-21 12:23+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/gammu/website/"
+"sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2.19-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: downloads/models.py:27
 msgid "Source code"
@@ -24,7 +25,7 @@ msgstr "Källkod"
 
 #: downloads/models.py:28
 msgid "Windows binaries"
-msgstr ""
+msgstr "Binärfiler för Windows"
 
 #: downloads/models.py:146
 #, python-format
@@ -46,6 +47,9 @@ msgid ""
 "The page you are looking for was not found. Try choosing something from the\n"
 "navigation bellow or use <a href=\"/search/\">search facility</a>.\n"
 msgstr ""
+"\n"
+"Sidan du söker hittades inte. Välj något i\n"
+"navigeringen eller använd <a href=\"/search/\">sökfunktionen</a>.\n"
 
 #: html/403.html:18 html/404.html:18
 msgid ""
@@ -53,14 +57,17 @@ msgid ""
 "This site includes information about Gammu and Wammu, you might want to\n"
 "continue to pages of following projects:\n"
 msgstr ""
+"\n"
+"Här finns information om Gammu och Wammu. Du kan gå vidare till\n"
+"sidorna för följande projekt:\n"
 
 #: html/404.html:4 html/404.html:8
 msgid "Page Not Found"
-msgstr ""
+msgstr "Sidan hittades inte"
 
 #: html/500.html:4 html/500.html:8
 msgid "Server Error"
-msgstr ""
+msgstr "Serverfel"
 
 #: html/500.html:11
 msgid ""
@@ -69,10 +76,14 @@ msgid ""
 "our\n"
 "trained monkeys to fix the issue.\n"
 msgstr ""
+"\n"
+"Servern fick allvarliga problem när din begäran behandlades. Vi har just "
+"skickat våra\n"
+"tränade apor för att lösa problemet.\n"
 
 #: html/authors.html:4 html/authors.html:7
 msgid "Wammu and Gammu Authors"
-msgstr ""
+msgstr "Författare till Wammu och Gammu"
 
 #: html/authors.html:10
 msgid ""
@@ -80,6 +91,10 @@ msgid ""
 "Lot of people contributed to Gammu, python-gammu and Wammu in the past. You\n"
 "can find the most visible here.\n"
 msgstr ""
+"\n"
+"Många har genom åren bidragit till Gammu, python-gammu och Wammu. Här hittar "
+"du dem\n"
+"som gjort sig mest bemärkta.\n"
 
 #: html/authors.html:19
 msgid ""
@@ -91,6 +106,14 @@ msgid ""
 "application on top of it</a>. In 2007 he has become maintainer of the Gammu\n"
 "project and he is still in the charge here.\n"
 msgstr ""
+"\n"
+"Michal började bidra omkring 2002 med förbättringar av AT-\n"
+"modulen och bidrog senare med en modul för Alcatel-telefoner. Därefter skrev "
+"han <a\n"
+"href=\"/python-gammu/\">Python-bindningar för Gammu</a> och <a href=\"/wammu/"
+"\">ett grafiskt\n"
+"gränssnittsprogram ovanpå dessa</a>. År 2007 blev han ansvarig för Gammu-\n"
+"projektet och har fortfarande det ansvaret.\n"
 
 #: html/authors.html:29 html/authors.html:50 html/phonedb/vendor.html:21
 msgid "Website"
@@ -98,7 +121,7 @@ msgstr "Webbplats"
 
 #: html/authors.html:34
 msgid "E-mail"
-msgstr ""
+msgstr "E-post"
 
 #: html/authors.html:41
 msgid ""
@@ -111,10 +134,17 @@ msgid ""
 "resigned\n"
 "because lack of time. He is not active in the project anymore.\n"
 msgstr ""
+"\n"
+"Marcin startade ursprungligen projektet som en avknoppning av Gnokii "
+"eftersom han inte var\n"
+"nöjd med delar av den befintliga koden. Han bidrog med merparten av kärnan "
+"och Nokia-\n"
+"modulerna och ledde projektet till januari 2007, då han slutade på grund av\n"
+"tidsbrist. Han är inte längre aktiv i projektet.\n"
 
 #: html/authors.html:55
 msgid "Gnokii authors"
-msgstr ""
+msgstr "Författare till Gnokii"
 
 #: html/authors.html:58
 msgid ""
@@ -125,26 +155,30 @@ msgid ""
 "Manfred\n"
 "Jonsson.\n"
 msgstr ""
+"\n"
+"Eftersom koden ursprungligen var en avknoppning av Gnokii-projektet vill vi\n"
+"tacka alla som bidrog där, särskilt Pavel Janík, Pawel Kot och Manfred\n"
+"Jonsson.\n"
 
 #: html/base.html:12
 msgid "Website of Gammu and Wammu, the software for managing GSM cell phones."
-msgstr ""
+msgstr "Webbplats för Gammu och Wammu, program för hantering av GSM-mobiler."
 
 #: html/base.html:35
 msgid "Skip to content"
-msgstr ""
+msgstr "Hoppa till innehållet"
 
 #: html/base.html:41
 msgid "Gammu and Wammu"
-msgstr ""
+msgstr "Gammu och Wammu"
 
 #: html/base.html:47
 msgid "Menu"
-msgstr ""
+msgstr "Meny"
 
 #: html/base.html:49
 msgid "Primary navigation"
-msgstr ""
+msgstr "Primär navigering"
 
 #: html/base.html:53
 msgid "Family"
@@ -152,7 +186,7 @@ msgstr "Familj"
 
 #: html/base.html:60
 msgid "Third party"
-msgstr ""
+msgstr "Tredje part"
 
 #: html/base.html:66
 msgid "Support"
@@ -160,22 +194,20 @@ msgstr "Support"
 
 #: html/base.html:68 html/base.html:112 html/base.html:125 html/base.html:138
 msgid "Overview"
-msgstr ""
+msgstr "Översikt"
 
 # msgid "Not supported id: %s"
 #: html/base.html:69
-#, fuzzy
-#| msgid "Community supporter"
 msgid "Community"
-msgstr "Gemenskapsstödgivare"
+msgstr "Gemenskap"
 
 #: html/base.html:70
 msgid "Reporting bugs"
-msgstr ""
+msgstr "Rapportera fel"
 
 #: html/base.html:71
 msgid "Commercial support"
-msgstr ""
+msgstr "Kommersiell support"
 
 #: html/base.html:77 html/downloads/detail.html:4 html/downloads/release.html:4
 #: html/gammu-family.html:15 html/gammu-family.html:28
@@ -183,27 +215,27 @@ msgstr ""
 #: html/gammu-family.html:67 html/gammu.html:53 html/libgammu.html:37
 #: html/python-gammu.html:25 html/smsd.html:56 html/wammu.html:49
 msgid "Download"
-msgstr ""
+msgstr "Ladda ner"
 
 #: html/base.html:79
 msgid "All downloads"
-msgstr ""
+msgstr "Alla nedladdningar"
 
 #: html/base.html:80 html/downloads/index.html:25
 msgid "Download Gammu"
-msgstr ""
+msgstr "Ladda ner Gammu"
 
 #: html/base.html:81 html/downloads/index.html:32
 msgid "Download python-gammu"
-msgstr ""
+msgstr "Ladda ner python-gammu"
 
 #: html/base.html:82 html/downloads/index.html:39
 msgid "Download Wammu"
-msgstr ""
+msgstr "Ladda ner Wammu"
 
 #: html/base.html:88 html/index.html:24
 msgid "News"
-msgstr ""
+msgstr "Nyheter"
 
 #: html/base.html:90
 msgid "All news"
@@ -211,56 +243,56 @@ msgstr "Alla nyheter"
 
 #: html/base.html:99 html/sidebars/gammu.html:3 html/sidebars/wammu.html:3
 msgid "Screenshots"
-msgstr ""
+msgstr "Skärmbilder"
 
 #: html/base.html:101
 msgid "All screenshots"
-msgstr ""
+msgstr "Alla skärmbilder"
 
 #: html/base.html:110 html/gammu.html:61 html/libgammu.html:46
 #: html/python-gammu.html:64 html/smsd.html:66 html/wammu.html:58
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentation"
 
 #: html/base.html:113 html/docs/index.html:21
 msgid "Gammu Manual"
-msgstr ""
+msgstr "Gammu-handboken"
 
 #: html/base.html:114
 msgid "FAQ"
-msgstr ""
+msgstr "Vanliga frågor"
 
 #: html/base.html:115
 msgid "For developers"
-msgstr ""
+msgstr "För utvecklare"
 
 #: html/base.html:116 html/phonedb/body.html:16
 msgid "Configuration"
-msgstr ""
+msgstr "Konfiguration"
 
 #: html/base.html:117 html/sidebars/common.html:3 phonedb/charts.py:39
 msgid "Supported phones"
-msgstr ""
+msgstr "Telefoner som stöds"
 
 #: html/base.html:123
 msgid "Contribute"
-msgstr ""
+msgstr "Bidra"
 
 #: html/base.html:126
 msgid "Translate"
-msgstr ""
+msgstr "Översätt"
 
 #: html/base.html:127
 msgid "Develop"
-msgstr ""
+msgstr "Utveckla"
 
 #: html/base.html:128
 msgid "Wanted skills"
-msgstr ""
+msgstr "Efterfrågade färdigheter"
 
 #: html/base.html:129
 msgid "Publicity"
-msgstr ""
+msgstr "Marknadsföring"
 
 #: html/base.html:130 html/base.html:185
 msgid "Donate"
@@ -268,15 +300,15 @@ msgstr "Donera"
 
 #: html/base.html:136
 msgid "Tools"
-msgstr ""
+msgstr "Verktyg"
 
 #: html/base.html:139
 msgid "PDU encoder"
-msgstr ""
+msgstr "PDU-kodare"
 
 #: html/base.html:140
 msgid "PDU decoder"
-msgstr ""
+msgstr "PDU-avkodare"
 
 #: html/base.html:141
 msgid "Countries"
@@ -284,11 +316,11 @@ msgstr "Länder"
 
 #: html/base.html:142
 msgid "Networks"
-msgstr ""
+msgstr "Nätverk"
 
 #: html/base.html:161
 msgid "Help with translations!"
-msgstr ""
+msgstr "Hjälp till med översättningar!"
 
 #: html/base.html:184
 msgid "License"
@@ -296,11 +328,11 @@ msgstr "Licens"
 
 #: html/base.html:185
 msgid "Support Gammu/Wammu by donating money!"
-msgstr ""
+msgstr "Stöd Gammu/Wammu genom att donera pengar!"
 
 #: html/base.html:186
 msgid "Search for Gammu/Wammu related questions"
-msgstr ""
+msgstr "Sök efter frågor om Gammu/Wammu"
 
 # msgid "Search:"
 #: html/base.html:186 html/phonedb/index.html:51 html/phonedb/index.html:55
@@ -311,27 +343,27 @@ msgstr "Sök"
 
 #: html/base.html:187
 msgid "Gammu and Wammu authors"
-msgstr ""
+msgstr "Författare till Gammu och Wammu"
 
 #: html/base.html:187
 msgid "Authors"
-msgstr ""
+msgstr "Författare"
 
 #: html/base.html:193
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 #: html/base.html:203
 msgid "Previous"
-msgstr ""
+msgstr "Föregående"
 
 #: html/base.html:206
 msgid "Next"
-msgstr ""
+msgstr "Nästa"
 
 #: html/contribute/code.html:4 html/contribute/code.html:8
 msgid "Coding for Wammu and Gammu"
-msgstr ""
+msgstr "Programmering för Wammu och Gammu"
 
 #: html/contribute/code.html:11
 msgid ""
@@ -345,6 +377,14 @@ msgid ""
 "understand the code. If you want to know what is planned to happen in Gammu\n"
 "and Wammu, please check the <a href=\"/docs/roadmap/\">roadmap</a>.\n"
 msgstr ""
+"\n"
+"Gammu är skrivet i C och Wammu i <a href=\"https://www.python.org/\">Python</"
+"a>.\n"
+"För att bidra direkt med kod behöver du därför\n"
+"kunna ett av språken. Du har troligen nytta av delar av\n"
+"<a href=\"/docs/devel/\">utvecklardokumentationen</a> för att\n"
+"förstå koden. I vår <a href=\"/docs/roadmap/\">färdplan</a> kan du\n"
+"läsa om planerna för kommande versioner av Gammu och Wammu.\n"
 
 #: html/contribute/code.html:22
 msgid "Version Control System"
@@ -358,6 +398,11 @@ msgid ""
 "system. It allows you create own local branch, develop the code and then\n"
 "submit us patches or merge request for the changes.\n"
 msgstr ""
+"\n"
+"Vi använder för närvarande <a href=\"https://git-scm.com/\">Git</a> för "
+"versions-\n"
+"hantering. Du kan skapa en egen lokal gren, utveckla koden och sedan\n"
+"skicka oss programfixar eller en begäran om sammanslagning.\n"
 
 #: html/contribute/code.html:32
 msgid ""
@@ -369,6 +414,12 @@ msgid ""
 "on their site or just clone the repository and investigate it locally. To\n"
 "clone Wammu and Gammu sources, use following commands:\n"
 msgstr ""
+"\n"
+"Git-arkiven finns på <a href=\"https://github.com/\">GitHub</a>\n"
+"i projektet <a href=\"https://github.com/gammu/\">Gammu</a>.\n"
+"Där kan du bläddra i koden eller\n"
+"klona arkivet och undersöka det lokalt. Klona\n"
+"källkoden för Wammu och Gammu med följande kommandon:\n"
 
 #: html/contribute/code.html:56
 msgid ""
@@ -378,10 +429,15 @@ msgid ""
 "to\n"
 "have <a href=\"https://www.cmake.org/\">CMake</a>.\n"
 msgstr ""
+"\n"
+"Anvisningar för att bygga och installera finns i filen\n"
+"<code>INSTALL</code> för både Gammu och Wammu. För att kompilera Gammu "
+"behöver du\n"
+"ha <a href=\"https://www.cmake.org/\">CMake</a>.\n"
 
 #: html/contribute/code.html:63
 msgid "Code Snapshots"
-msgstr ""
+msgstr "Ögonblicksbilder av källkoden"
 
 #: html/contribute/code.html:65
 msgid ""
@@ -389,10 +445,14 @@ msgid ""
 "If you for some reason do not want to use version control system, you can\n"
 "always download fresh snapshots of current code from GitHub.\n"
 msgstr ""
+"\n"
+"Om du av någon anledning inte vill använda ett versionshanteringssystem kan "
+"du\n"
+"alltid ladda ner färska ögonblicksbilder av den aktuella koden från GitHub.\n"
 
 #: html/contribute/code.html:72
 msgid "Patch Submission"
-msgstr ""
+msgstr "Skicka in en programfix"
 
 #: html/contribute/code.html:74
 msgid ""
@@ -404,20 +464,29 @@ msgid ""
 "feature\n"
 "requests.\n"
 msgstr ""
+"\n"
+"Det enklaste sättet att lämna ett bidrag är att skicka en pull-begäran\n"
+"till motsvarande GitHub-arkiv. Om du vill diskutera tillvägagångssättet\n"
+"innan du skriver kod kan du starta en tråd i\n"
+"<a href=\"/support/community/\">communityforumet</a>. Använd <a href=\"/"
+"support/bugs/\">felspåraren</a>\n"
+"för felrapporter och önskemål om nya funktioner.\n"
 
 #: html/contribute/code.html:84
 msgid "Testing"
-msgstr ""
+msgstr "Testning"
 
 #: html/contribute/code.html:86
 msgid ""
 "Gammu comes with quite comprehensive testsuite, which is being run "
 "continuosly using <a href=\"https://travis-ci.org/gammu/gammu\">Travis</a>."
 msgstr ""
+"Gammu har en omfattande testsvit som körs kontinuerligt med <a "
+"href=\"https://travis-ci.org/gammu/gammu\">Travis</a>."
 
 #: html/contribute/index.html:4 html/contribute/index.html:8
 msgid "Contribute to Wammu and Gammu"
-msgstr ""
+msgstr "Bidra till Wammu och Gammu"
 
 #: html/contribute/index.html:11 html/contribute/wanted.html:11
 msgid ""
@@ -427,6 +496,12 @@ msgid ""
 "welcome\n"
 "to help us in any way. You really do not need developer skills to help.\n"
 msgstr ""
+"\n"
+"Gammu och Wammu är projekt för fri programvara som drivs av volontärer på "
+"deras\n"
+"fritid. Det behövs alltid fler volontärer och du är välkommen att hjälpa "
+"till på\n"
+"alla sätt. Du behöver inga utvecklarkunskaper för att bidra.\n"
 
 #: html/contribute/index.html:19
 msgid ""
@@ -434,10 +509,14 @@ msgid ""
 "Please check our list of <a href=\"/contribute/wanted/\"><strong>wanted\n"
 "skills</strong></a>, to get an idea who we are currently looking for.\n"
 msgstr ""
+"\n"
+"Titta gärna på vår lista över <a href=\"/contribute/wanted/\"><strong>"
+"efterfrågade\n"
+"färdigheter</strong></a> för att se vilka vi söker just nu.\n"
 
 #: html/contribute/index.html:25
 msgid "Using"
-msgstr ""
+msgstr "Använda programmen"
 
 #: html/contribute/index.html:27
 msgid ""
@@ -449,6 +528,14 @@ msgid ""
 "all\n"
 "use cases on our own!\n"
 msgstr ""
+"\n"
+"Bara genom att använda våra verktyg och ge utvecklarna <a href=\"/support/"
+"bugs/\">bra\n"
+"<strong>återkoppling</strong></a> kan du göra stor nytta. Berätta vad du "
+"skulle ändra eller förbättra.\n"
+"Du kanske använder programvaran på ett unikt sätt och vi kan inte själva "
+"upptäcka alla\n"
+"användningsområden!\n"
 
 #: html/contribute/index.html:36
 msgid ""
@@ -459,10 +546,16 @@ msgid ""
 "developers. Just don't be afraid of writing about our tools in your blog,\n"
 "twitter, facebook or whatever online media you use.\n"
 msgstr ""
+"\n"
+"Att <a href=\"/contribute/publicity/\"><strong>berätta</strong> om</a> "
+"verktyget du använder och hur du\n"
+"använder det kan också hjälpa projektet att nå fler användare och\n"
+"utvecklare. Skriv gärna om våra verktyg på din blogg,\n"
+"Twitter, Facebook eller andra nätmedier du använder.\n"
 
 #: html/contribute/index.html:44
 msgid "Improving"
-msgstr ""
+msgstr "Förbättra programmen"
 
 #: html/contribute/index.html:47
 msgid ""
@@ -478,6 +571,15 @@ msgid ""
 "you\n"
 "are skilled in this area, your help would be also welcome!\n"
 msgstr ""
+"\n"
+"Det finns många sätt att förbättra programvaran. Om\n"
+"du inte kan programmera kan du alltid\n"
+"<a href=\"/contribute/translate/\"><strong>översätta</strong> till ditt\n"
+"språk</a>. För utvecklare som kan C eller Python\n"
+"kan det vara enkelt att <a href=\"/contribute/code/\">bidra\n"
+"med lite <strong>kod</strong></a>. Grafiken i\n"
+"programmen håller inte heller särskilt hög kvalitet.\n"
+"Om du är skicklig på området är din hjälp välkommen!\n"
 
 #: html/contribute/index.html:60
 msgid ""
@@ -487,10 +589,14 @@ msgid ""
 "on\n"
 "your platform, especially if it some which we do not test so far.\n"
 msgstr ""
+"\n"
+"Du kan också hjälpa till genom att regelbundet <a\n"
+"href=\"/contribute/code/#testing\">köra en <strong>testsvit</strong></a> på\n"
+"din plattform, särskilt om vi ännu inte testar den.\n"
 
 #: html/contribute/index.html:67
 msgid "Donating"
-msgstr ""
+msgstr "Donera"
 
 #: html/contribute/index.html:70
 msgid ""
@@ -499,10 +605,14 @@ msgid ""
 "href=\"/donate/\">donating them</a> some money or some items from their "
 "wishlist.\n"
 msgstr ""
+"\n"
+"Du kan förstås också uppskatta författarnas arbete genom att <a\n"
+"href=\"/donate/\">donera</a> pengar eller några av sakerna på deras "
+"önskelista.\n"
 
 #: html/contribute/publicity.html:4 html/contribute/publicity.html:8
 msgid "Publicity for Wammu and Gammu"
-msgstr ""
+msgstr "Marknadsföring för Wammu och Gammu"
 
 #: html/contribute/publicity.html:11
 msgid ""
@@ -512,6 +622,11 @@ msgid ""
 "lot\n"
 "to gain new users and developers.\n"
 msgstr ""
+"\n"
+"Marknadsföring är viktig för alla projekt. Om ingen känner till projektet\n"
+"använder ingen det. Berätta därför gärna om Gammu och Wammu för att hjälpa "
+"oss\n"
+"att nå nya användare och utvecklare.\n"
 
 #: html/contribute/publicity.html:19
 msgid ""
@@ -522,10 +637,15 @@ msgid ""
 "really do\n"
 "not follow all blogs in the world to scan for bug reports.\n"
 msgstr ""
+"\n"
+"Om du har hittat ett fel får du å andra sidan gärna <a href=\"/support/bugs/"
+"\">rapportera\n"
+"det</a> till oss i stället för att bara beskriva det på din\n"
+"blogg. Vi följer faktiskt inte alla bloggar i världen efter felrapporter.\n"
 
 #: html/contribute/publicity.html:26
 msgid "Third Party Applications"
-msgstr ""
+msgstr "Program från tredje part"
 
 #: html/contribute/publicity.html:29
 msgid ""
@@ -537,10 +657,15 @@ msgid ""
 "page, what will in reward bring users to your project. Just <a\n"
 "href=\"/support/\">let us know</a> about it!\n"
 msgstr ""
+"\n"
+"Har du skapat ett bra verktyg med Gammu? Skriv gärna om det.\n"
+"Vi kan också lista ditt verktyg på vår <a href=\"/links/\">sida\n"
+"med tredjepartsprogram</a>, vilket kan ge ditt projekt fler\n"
+"användare. <a href=\"/support/\">Hör bara av dig</a> och berätta!\n"
 
 #: html/contribute/publicity.html:37
 msgid "Logos or Screenshots"
-msgstr ""
+msgstr "Logotyper eller skärmbilder"
 
 #: html/contribute/publicity.html:39
 msgid ""
@@ -552,10 +677,15 @@ msgid ""
 "logos are available in various resolutions as well as in scalable format in\n"
 "<a href=\"/contribute/code/#vcs\">wammu source repository</a>.\n"
 msgstr ""
+"\n"
+"Du får använda alla skärmbilder på webbplatsen i dina inlägg så länge\n"
+"du följer <a href=\"/license/\">licensvillkoren</a>. Logotyperna\n"
+"för Gammu och Wammu finns i flera upplösningar och i skalbart format\n"
+"i <a href=\"/contribute/code/#vcs\">källkodsarkivet för Wammu</a>.\n"
 
 #: html/contribute/translate.html:4 html/contribute/translate.html:8
 msgid "Translating Wammu and Gammu"
-msgstr ""
+msgstr "Översättning av Wammu och Gammu"
 
 #: html/contribute/translate.html:11
 msgid ""
@@ -566,10 +696,15 @@ msgid ""
 "have\n"
 "to spend much time on it.\n"
 msgstr ""
+"\n"
+"Om du kan engelska och något annat språk kan du göra Gammu\n"
+"och Wammu mer tillgängliga för användare som inte kan engelska.\n"
+"Att översätta är mycket enkelt. Du kan översätta några\n"
+"texter då och då utan att behöva lägga så mycket tid på det.\n"
 
 #: html/contribute/translate.html:18
 msgid "Gettext"
-msgstr ""
+msgstr "Gettext"
 
 #: html/contribute/translate.html:20
 msgid ""
@@ -583,10 +718,18 @@ msgid ""
 "documentation. There exists variety of tools which can handle gettext\n"
 "translations, so you can choose the one which fits your needs.\n"
 msgstr ""
+"\n"
+"Gammu, Wammu och den här webbplatsen använder\n"
+"<a href=\"https://en.wikipedia.org/wiki/GNU_gettext\">gettext</a> för att "
+"översätta\n"
+"meddelanden i gränssnittet. Gammu använder dessutom gettext\n"
+"tillsammans med <a href=\"https://po4a.alioth.debian.org/\">po4a</a>\n"
+"för att översätta dokumentationen. Det finns flera verktyg\n"
+"för gettext-översättningar, så du kan välja det som passar dig.\n"
 
 #: html/contribute/translate.html:30
 msgid "Translating po Files"
-msgstr ""
+msgstr "Översätta PO-filer"
 
 #: html/contribute/translate.html:32
 msgid ""
@@ -597,10 +740,16 @@ msgid ""
 "and then send updated po file to the author. You can do this when you are\n"
 "offline, but on the other side, it somehow prevents collaboration.\n"
 msgstr ""
+"\n"
+"Det traditionella sättet att översätta är att ladda ner en PO-fil,\n"
+"översätta den i en redigerare (till exempel <a href=\"https://www.poedit.net/"
+"\">Poedit</a>)\n"
+"och sedan skicka den uppdaterade filen till författaren.\n"
+"Det fungerar utan nätanslutning men försvårar samtidigt samarbetet.\n"
 
 #: html/contribute/translate.html:40
 msgid "Weblate"
-msgstr ""
+msgstr "Weblate"
 
 #: html/contribute/translate.html:42
 msgid ""
@@ -617,14 +766,23 @@ msgid ""
 "There\n"
 "are separate translations projects:\n"
 msgstr ""
+"\n"
+"Ett annat alternativ är ett webbaserat översättningssystem där\n"
+"många kan arbeta med samma översättning genom att översätta en\n"
+"text i taget. Vi använder för närvarande <a href=\"https://weblate.org/\">"
+"Weblate</a>\n"
+"för att hantera översättningar. Skapa ett konto\n"
+"där och börja översätta. Du kan redan se tiotals språk, men\n"
+"om ditt språk saknas kan du <a href=\"/support/\">meddela oss</a>\n"
+"så lägger vi till det. Det finns separata översättningsprojekt:\n"
 
 #: html/contribute/translate.html:54
 msgid "Introduction page"
-msgstr ""
+msgstr "Introduktionssida"
 
 #: html/contribute/translate.html:58
 msgid "This website"
-msgstr ""
+msgstr "Den här webbplatsen"
 
 #: html/contribute/translate.html:62
 msgid ""
@@ -637,10 +795,17 @@ msgid ""
 "better quality of translation and slower progress, so it's up to each\n"
 "translator to define policy.\n"
 msgstr ""
+"\n"
+"Som standard får alla inloggade översätta till alla språk. Om du\n"
+"vill ha bättre kontroll över ett språk kan du dock\n"
+"<a href=\"/support/\">meddela oss</a> så att andra bara kan föreslå "
+"översättningar.\n"
+"Det brukar ge bättre kvalitet men långsammare framsteg. Varje\n"
+"översättare får därför själv avgöra vilken policy som passar.\n"
 
 #: html/contribute/translate.html:71
 msgid "Hints for Translators"
-msgstr ""
+msgstr "Tips för översättare"
 
 #: html/contribute/translate.html:73
 msgid ""
@@ -648,6 +813,9 @@ msgid ""
 "In menu items, there is often used ampresand (&amp;), it means keybord\n"
 "shortcut for menu item. Please make those shortcuts unique in each menu.\n"
 msgstr ""
+"\n"
+"I menyobjekt används ofta ett et-tecken (&amp;) för att ange en tangent-\n"
+"genväg. Se till att genvägarna är unika i varje meny.\n"
 
 #: html/contribute/translate.html:80
 msgid ""
@@ -658,6 +826,12 @@ msgid ""
 "code>\n"
 "is two letter code of your translation.\n"
 msgstr ""
+"\n"
+"Testa gärna översättningarna i programmet. Ladda ner MO-filen från\n"
+"översättningssystemet och placera den i\n"
+"<code>/usr/share/locale/aa/LC_MESSAGES/wammu.mo</code>, där <code>aa</code> "
+"är tvåbokstavskoden\n"
+"för språket.\n"
 
 #: html/contribute/translate.html:89
 #, python-format
@@ -666,10 +840,12 @@ msgid ""
 "href=\"%(url)s\">dictionary for the project</a>. If it is not defined, you "
 "can help creating one!"
 msgstr ""
+"Följ den terminologi som anges för ditt språk i <a href=\"%(url)s\">"
+"projektets ordlista</a>. Om den saknas kan du hjälpa till att skapa en."
 
 #: html/contribute/translate.html:92
 msgid "What is Important?"
-msgstr ""
+msgstr "Vad är viktigt?"
 
 #: html/contribute/translate.html:94
 msgid ""
@@ -678,6 +854,9 @@ msgid ""
 "the\n"
 "following rules to find the most important things:\n"
 msgstr ""
+"\n"
+"Om översättningen är i dåligt skick kan arbetet vara omfattande. Följ\n"
+"dessa regler för att hitta det viktigaste:\n"
 
 #: html/contribute/translate.html:101
 msgid ""
@@ -686,6 +865,9 @@ msgid ""
 "Wammu.\n"
 "It is just good place to start and get to know some basic terminology.\n"
 msgstr ""
+"\n"
+"Meddelanden i libGammu – de är få och används även i Wammu.\n"
+"Det är en bra början för att lära sig grundläggande terminologi.\n"
 
 #: html/contribute/translate.html:105
 msgid ""
@@ -693,12 +875,18 @@ msgid ""
 "Wammu translation - the is the application which is most frequently used by\n"
 "users with little English knowledge.\n"
 msgstr ""
+"\n"
+"Översättningen av Wammu – det är programmet som oftast används av\n"
+"användare med begränsade kunskaper i engelska.\n"
 
 #: html/contribute/translate.html:109
 msgid ""
 "\n"
 "Gammu translation - it's nice to have but not really a high priority.\n"
 msgstr ""
+"\n"
+"Översättningen av Gammu – den är trevlig att ha men har inte särskilt hög "
+"prioritet.\n"
 
 #: html/contribute/translate.html:112
 msgid ""
@@ -707,6 +895,9 @@ msgid ""
 "website\n"
 "translated for new users.\n"
 msgstr ""
+"\n"
+"Wammus webbplats – här finns mycket text och det är\n"
+"bra för nya användare om webbplatsen är översatt.\n"
 
 #: html/contribute/translate.html:116
 msgid ""
@@ -714,10 +905,13 @@ msgid ""
 "Gammu documentation - it would be great to have this translated to many\n"
 "languages, but it is huge amount of text to translate.\n"
 msgstr ""
+"\n"
+"Gammus dokumentation – det vore bra att få den översatt till många\n"
+"språk, men det är mycket text att översätta.\n"
 
 #: html/contribute/wanted.html:4 html/contribute/wanted.html:8
 msgid "Wanted Skills for Wammu and Gammu"
-msgstr ""
+msgstr "Efterfrågade färdigheter för Wammu och Gammu"
 
 #: html/contribute/wanted.html:19
 msgid ""
@@ -731,10 +925,17 @@ msgid ""
 "<a href=\"/support/community/\"><strong>contact us through the community "
 "forum</strong></a>.\n"
 msgstr ""
+"\n"
+"Nedan listar vi de kompetenser som vi har mest nytta av just nu.\n"
+"Om ingen passar dina kunskaper kan det ändå finnas något du kan\n"
+"hjälpa till med som vi inte har tagit upp här. Om du tror att dina\n"
+"färdigheter kan komma till nytta kan du gärna\n"
+"<a href=\"/support/community/\"><strong>kontakta oss via communityforumet</"
+"strong></a>.\n"
 
 #: html/contribute/wanted.html:28
 msgid "Documentation writer"
-msgstr ""
+msgstr "Dokumentationsskribent"
 
 #: html/contribute/wanted.html:31
 msgid ""
@@ -745,6 +946,12 @@ msgid ""
 "any\n"
 "special skill for this, writing plain text is enough.\n"
 msgstr ""
+"\n"
+"Vi har ganska omfattande <a href=\"https://docs.gammu.org/\">dokumentation</"
+"a>, men det finns\n"
+"fortfarande många delar som kan utökas. Du behöver inga särskilda "
+"kunskaper,\n"
+"det räcker att kunna skriva vanlig text.\n"
 
 # msgid "Not supported id: %s"
 #: html/contribute/wanted.html:38
@@ -761,10 +968,15 @@ msgid ""
 "can\n"
 "be answered by looking at documentation.\n"
 msgstr ""
+"\n"
+"Har du grundläggande kunskaper om Gammu och vill hjälpa andra?\n"
+"Ett av de bästa sätten är att svara på användarnas frågor i\n"
+"communityforumet. Ofta behövs inga djupa tekniska kunskaper eftersom\n"
+"de flesta frågor kan besvaras med hjälp av dokumentationen.\n"
 
 #: html/contribute/wanted.html:49
 msgid "Windows Developer"
-msgstr ""
+msgstr "Windows-utvecklare"
 
 #: html/contribute/wanted.html:52
 msgid ""
@@ -774,6 +986,10 @@ msgid ""
 "you\n"
 "need some experiences with Windows API.\n"
 msgstr ""
+"\n"
+"De flesta utvecklare arbetar för närvarande med Linux eller BSD. Det\n"
+"gör att stödet för Windows är något bristfälligt. Du behöver troligen\n"
+"ha Visual Studio installerat och ha viss erfarenhet av Windows API.\n"
 
 #: html/contribute/wanted.html:59
 msgid "Translators"
@@ -785,10 +1001,13 @@ msgid ""
 "There are always things to translate to almost any language, just check\n"
 "dedicated page <a href=\"/contribute/translate/\">about translating</a>.\n"
 msgstr ""
+"\n"
+"Det finns alltid saker att översätta till nästan alla språk.\n"
+"Besök sidan <a href=\"/contribute/translate/\">om översättning</a>.\n"
 
 #: html/contribute/wanted.html:68
 msgid "Graphics/Designer"
-msgstr ""
+msgstr "Grafik och design"
 
 #: html/contribute/wanted.html:71
 msgid ""
@@ -796,10 +1015,14 @@ msgid ""
 "Graphics and icons used in Wammu are quite poor quality right now. We would\n"
 "definitely make use of somebody more skilled in this area.\n"
 msgstr ""
+"\n"
+"Grafiken och ikonerna i Wammu håller för närvarande ganska låg kvalitet. Vi "
+"skulle\n"
+"avgjort ha nytta av någon med större kompetens på området.\n"
 
 #: html/contribute/wanted.html:77
 msgid "Symbian Developer"
-msgstr ""
+msgstr "Symbian-utvecklare"
 
 #: html/contribute/wanted.html:80
 msgid ""
@@ -810,6 +1033,11 @@ msgid ""
 "for\n"
 "this purpose, but it lacks support for recent Symbian versions).\n"
 msgstr ""
+"\n"
+"Gammu saknar för närvarande stöd för Symbian. För att få\n"
+"sådant stöd behöver vi utveckla ett program för Symbian\n"
+"som vi kan kommunicera med. Gnapplet används för detta\n"
+"ändamål i dag men saknar stöd för nyare Symbian-versioner.\n"
 
 #: html/contribute/wanted.html:89
 msgid ""
@@ -817,10 +1045,13 @@ msgid ""
 "The very same probably applies to other modern platforms such as Android,\n"
 "Maemo or Windows Mobile.\n"
 msgstr ""
+"\n"
+"Detsamma gäller troligen andra moderna plattformar som Android,\n"
+"Maemo eller Windows Mobile.\n"
 
 #: html/contribute/wanted.html:95
 msgid "Python Developer"
-msgstr ""
+msgstr "Python-utvecklare"
 
 #: html/contribute/wanted.html:98
 msgid ""
@@ -830,10 +1061,14 @@ msgid ""
 "you\n"
 "wish.\n"
 msgstr ""
+"\n"
+"Wammu skulle behöva mycket mer uppmärksamhet från utvecklare.\n"
+"Du får ganska fria händer att utveckla projektet och utforma det som du\n"
+"vill.\n"
 
 #: html/contribute/wanted.html:105
 msgid "C Developer"
-msgstr ""
+msgstr "C-utvecklare"
 
 #: html/contribute/wanted.html:108
 msgid ""
@@ -842,10 +1077,14 @@ msgid ""
 "hands\n"
 "can manage them faster.\n"
 msgstr ""
+"\n"
+"Det finns alltid många fel och funktionsönskemål för Gammus kärna och fler "
+"utvecklare\n"
+"kan hantera dem snabbare.\n"
 
 #: html/docs/index.html:4 html/docs/index.html:7
 msgid "Wammu and Gammu Documentation"
-msgstr ""
+msgstr "Dokumentation för Wammu och Gammu"
 
 #: html/docs/index.html:10
 #, python-format
@@ -857,14 +1096,19 @@ msgid ""
 "installing Gammu, configuring it, running the programs up to SMSD\n"
 "documentation and C or Python API.\n"
 msgstr ""
+"\n"
+"Den bästa användardokumentationen för Gammu finns i <strong>\n"
+"<a href=\"%(url)s/\">Gammu-handboken</a></strong>. Den täcker allt\n"
+"från installation och konfiguration till att köra programmen,\n"
+"samt dokumentation för SMSD och API:erna för C och Python.\n"
 
 #: html/docs/index.html:18
 msgid "You can also download documentation in PDF:"
-msgstr ""
+msgstr "Du kan också ladda ner dokumentationen i PDF-format:"
 
 #: html/docs/index.html:22
 msgid "Gammu SMSD Daemon Manual"
-msgstr ""
+msgstr "Handbok för Gammu SMSD"
 
 #: html/docs/index.html:26
 msgid ""
@@ -874,6 +1118,12 @@ msgid ""
 "experiences with\n"
 "Gammu and different phone models.\n"
 msgstr ""
+"\n"
+"Det bästa sättet att kontrollera stödet för en viss telefonmodell är att "
+"läsa\n"
+"<a href=\"/phones/\">Gammus telefondatabas</a>, där användare delar sina "
+"erfarenheter av\n"
+"Gammu och olika telefonmodeller.\n"
 
 #: html/docs/index.html:34
 #, python-format
@@ -884,10 +1134,14 @@ msgid ""
 "before\n"
 "asking in the <a href=\"/support/community/\">community forum</a>.\n"
 msgstr ""
+"\n"
+"Om du fortfarande har frågor kan du läsa\n"
+"<a href=\"%(url)s/faq\"><strong>Vanliga frågor</strong></a> innan du frågar\n"
+"på <a href=\"/support/community/\">communityforumet</a>.\n"
 
 #: html/docs/index.html:41
 msgid "Developer Documentation"
-msgstr ""
+msgstr "Utvecklardokumentation"
 
 #: html/docs/index.html:44
 #, python-format
@@ -900,6 +1154,13 @@ msgid ""
 "<strong><a href=\"%(url)sc/\">libGammu C API</a></strong> or\n"
 "<strong><a href=\"%(url)sinternal/\">internal API</a></strong>.\n"
 msgstr ""
+"\n"
+"Utvecklardokumentationen finns i <strong>\n"
+"<a href=\"%(url)s\">Gammu-handboken</a></strong>. Där finns dokumentation "
+"för\n"
+"<strong><a href=\"%(url)spython/\">Pythons API</a></strong>,\n"
+"<strong><a href=\"%(url)sc/\">libGammus C-API</a></strong> och\n"
+"<strong><a href=\"%(url)sinternal/\">det interna API:et</a></strong>.\n"
 
 #: html/docs/index.html:54
 #, python-format
@@ -909,6 +1170,11 @@ msgid ""
 "the next Gammu and Wammu releases, you can find this information in the\n"
 "<a href=\"%(url)sproject/roadmap.html\">roadmap</a>.\n"
 msgstr ""
+"\n"
+"Som utvecklare kan du vara intresserad av vad som planeras för nästa version "
+"av\n"
+"Gammu och Wammu. Det kan du läsa om i\n"
+"<a href=\"%(url)sproject/roadmap.html\">färdplanen</a>.\n"
 
 #: html/docs/index.html:62
 msgid ""
@@ -919,10 +1185,14 @@ msgid ""
 "<a href=\"https://github.com/gammu/gsm-docs/\">various GSM documentation</"
 "a>.\n"
 msgstr ""
+"\n"
+"Fler råd om protokollen finns i <code>docs/develop</code> i\n"
+"Gammus källkod. Du kan också använda Git-arkivet med\n"
+"<a href=\"https://github.com/gammu/gsm-docs/\">olika GSM-dokument</a>.\n"
 
 #: html/donate-thanks.html:4 html/donate-thanks.html:7
 msgid "Thank you for Donation!"
-msgstr ""
+msgstr "Tack för donationen!"
 
 #: html/donate-thanks.html:10
 msgid ""
@@ -931,20 +1201,26 @@ msgid ""
 "donated\n"
 "money in useful way.\n"
 msgstr ""
+"\n"
+"Tack för din donation till Gammu/Wammu! Vi ska göra vårt bästa för att "
+"använda de donerade\n"
+"pengarna på ett bra sätt.\n"
 
 #: html/donate.html:5 html/donate.html:8
 msgid "Donate to Gammu"
-msgstr ""
+msgstr "Donera till Gammu"
 
 #: html/donate.html:11
 msgid ""
 "Gammu as a free software is project run by volunteers in their free time. To "
 "appreciate their work you can donate them in one of ways mentioned below."
 msgstr ""
+"Gammu är fri programvara som utvecklas av volontärer på deras fritid. Du kan "
+"uppskatta deras arbete genom att donera på något av sätten nedan."
 
 #: html/donate.html:14
 msgid "Donate Money"
-msgstr ""
+msgstr "Donera pengar"
 
 #: html/donate.html:16
 msgid ""
@@ -958,14 +1234,20 @@ msgid ""
 "there is simply lot of them and having more available allows us to create\n"
 "better software.\n"
 msgstr ""
+"\n"
+"Tack för ditt intresse för att donera pengar till Gammu och\n"
+"Wammu. Pengarna kan motivera utvecklarna och användas för\n"
+"att köpa utrustning som behövs för tester. Vi har redan\n"
+"några mobiltelefoner, men det finns så många olika modeller\n"
+"att vi kan skapa bättre programvara med fler till hands.\n"
 
 #: html/donate.html:28
 msgid "Donate small amount in weekly intervals."
-msgstr ""
+msgstr "Donera ett mindre belopp varje vecka."
 
 #: html/donate.html:34
 msgid "Donate monthly amount for sustainable development"
-msgstr ""
+msgstr "Donera ett månatligt belopp för hållbar utveckling"
 
 #: html/donate.html:40
 msgid ""
@@ -976,10 +1258,16 @@ msgid ""
 "account or by using any major credit card. You can also directly send a\n"
 "donation to <code>michal@cihar.com</code>.\n"
 msgstr ""
+"\n"
+"Själva donationen hanteras av <a href=\"https://www.paypal.com/\">PayPal</a>"
+",\n"
+"där du kan betala med ditt konto eller\n"
+"med något av de vanligaste kreditkorten. Du kan också skicka\n"
+"en donation direkt till <code>michal@cihar.com</code>.\n"
 
 #: html/donate.html:57
 msgid "Bitcoin"
-msgstr ""
+msgstr "Bitcoin"
 
 #: html/donate.html:60
 #, python-format
@@ -988,10 +1276,13 @@ msgid ""
 "peer network</a> and send me Bitcoins to <code><a href=\"bitcoin:"
 "%(address)s\">%(address)s</a></code>."
 msgstr ""
+"Du kan också använda <a href=\"https://www.bitcoin.org/\">Bitcoin, ett "
+"nätverk mellan användare</a>, och skicka bitcoin till mig på <code><a "
+"href=\"bitcoin:%(address)s\">%(address)s</a></code>."
 
 #: html/donate.html:63
 msgid "Litecoin"
-msgstr ""
+msgstr "Litecoin"
 
 #: html/donate.html:66
 #, python-format
@@ -999,6 +1290,8 @@ msgid ""
 "You can also use Litecoin and donate me to <code><a href=\"litecoin:"
 "%(address)s\">%(address)s</a></code>."
 msgstr ""
+"Du kan också använda Litecoin och donera till mig på <code><a "
+"href=\"litecoin:%(address)s\">%(address)s</a></code>."
 
 #: html/downloads/detail.html:8
 #, python-format
@@ -1006,6 +1299,8 @@ msgid ""
 "\n"
 "Download %(program)s\n"
 msgstr ""
+"\n"
+"Ladda ner %(program)s\n"
 
 #: html/downloads/detail.html:27
 msgid "Linux binary packages"
@@ -1021,41 +1316,43 @@ msgstr "Ubuntu-paket"
 
 #: html/downloads/detail.html:37 html/downloads/platformlinks.html:11
 msgid "Ubuntu packages in PPA"
-msgstr ""
+msgstr "Ubuntu-paket i PPA"
 
 #: html/downloads/detail.html:40 html/downloads/platformlinks.html:14
 msgid "Fedora packages"
 msgstr "Fedora-paket"
 
 #: html/downloads/detail.html:43
-#, fuzzy
-#| msgid "Debian packages"
 msgid "Mageia packages"
-msgstr "Debian-paket"
+msgstr "Mageia-paket"
 
 #: html/downloads/detail.html:47 html/downloads/platformlinks.html:18
 msgid "RPM packages (openSUSE, Fedora, Mageia, SLES, RHEL, CentOS)"
-msgstr ""
+msgstr "RPM-paket (openSUSE, Fedora, Mageia, SLES, RHEL, CentOS)"
 
 #: html/downloads/detail.html:51
 msgid "Development version"
-msgstr ""
+msgstr "Utvecklingsversion"
 
 #: html/downloads/detail.html:54
 msgid ""
 "Should you be interested in git access or git snapshots, you can find them "
 "on <a href=\"/contribute/code/\">development page</a>."
 msgstr ""
+"Om du är intresserad av Git-åtkomst eller ögonblicksbilder från Git hittar "
+"du dem på <a href=\"/contribute/code/\">utvecklingssidan</a>."
 
 #: html/downloads/index.html:4
 msgid "Download Wammu and Gammu"
-msgstr ""
+msgstr "Ladda ner Wammu och Gammu"
 
 #: html/downloads/index.html:8
 msgid ""
 "\n"
 "Download\n"
 msgstr ""
+"\n"
+"Ladda ner\n"
 
 #: html/downloads/index.html:14
 msgid ""
@@ -1068,34 +1365,41 @@ msgid ""
 "for\n"
 "more details.\n"
 msgstr ""
+"\n"
+"Här kan du ladda ner två program, <a href=\"/gammu/\">Gammu</a>\n"
+"och <a href=\"/wammu/\">Wammu</a>. Wammu har ett grafiskt\n"
+"gränssnitt medan Gammu är ett kommandorads- program och innehåller\n"
+"en <a href=\"/smsd/\">SMS-demon</a> och\n"
+"<a href=\"/python-gammu/\">Python-bindningar</a>. Läs mer på de länkade "
+"sidorna.\n"
 
 #: html/downloads/index.html:46
 msgid "Syndication"
-msgstr ""
+msgstr "Syndikering"
 
 #: html/downloads/index.html:48
 msgid "DOAP for Wammu"
-msgstr ""
+msgstr "DOAP för Wammu"
 
 #: html/downloads/index.html:49
 msgid "DOAP for Gammu"
-msgstr ""
+msgstr "DOAP för Gammu"
 
 #: html/downloads/index.html:50
 msgid "PAD for Wammu"
-msgstr ""
+msgstr "PAD för Wammu"
 
 #: html/downloads/index.html:51
 msgid "PAD for Gammu"
-msgstr ""
+msgstr "PAD för Gammu"
 
 #: html/downloads/platformlinks.html:3
 msgid "Download sources or Windows binaries"
-msgstr ""
+msgstr "Ladda ner källkod eller binärfiler för Windows"
 
 #: html/downloads/platformlinks.html:20
 msgid "Development git snaphots and git access"
-msgstr ""
+msgstr "Ögonblicksbilder av utvecklingskoden och Git-åtkomst"
 
 #: html/downloads/platformmessage.html:3
 msgid ""
@@ -1106,6 +1410,12 @@ msgid ""
 "way to get it is to install it directly from your distribution "
 "repositories.\n"
 msgstr ""
+"\n"
+"Välj det nedladdningsalternativ som passar din plattform bäst. Om du "
+"använder Linux\n"
+"innehåller distributionen troligen redan binärpaket, så enklast är att "
+"installera\n"
+"direkt från distributionens paketförråd.\n"
 
 #: html/downloads/programs/gammu-source.html:3
 msgid ""
@@ -1119,12 +1429,21 @@ msgid ""
 "additional features which are listed in INSTALL file in sources. This file\n"
 "also contains more detailed instructions about compiling Gammu.\n"
 msgstr ""
+"\n"
+"Du laddar ner Gammus källkod. För att kompilera den behöver du en\n"
+"utvecklings- miljö för din plattform och verktyget <a href=\"https://"
+"www.cmake.org/\">CMake</a>\n"
+"för att konfigurera källkoden. Vissa tillvalsfunktioner\n"
+"har ytterligare krav som anges i filen INSTALL i källkoden.\n"
+"Där finns också mer detaljerade anvisningar för att kompilera Gammu.\n"
 
 #: html/downloads/programs/gammu-source.html:12
 msgid ""
 "This source tarball contains Gammu command line utility, libGammu library "
 "and Gammu SMSD."
 msgstr ""
+"Det här källkodspaketet innehåller Gammus kommandoradsverktyg, biblioteket "
+"libGammu och Gammu SMSD."
 
 #: html/downloads/programs/gammu-win32.html:3
 msgid ""
@@ -1132,6 +1451,9 @@ msgid ""
 "bit version and 32-bit version compiled with MSVC 9.0 to be compatible with "
 "Python 2.7."
 msgstr ""
+"Du laddar ner Gammus installationsprogram för Windows. Det finns en 32-"
+"bitarsversion, en 64-bitarsversion och en 32-bitarsversion kompilerad med "
+"MSVC 9.0 för kompatibilitet med Python 2.7."
 
 #: html/downloads/programs/gammu-win32.html:7
 #, python-format
@@ -1139,6 +1461,8 @@ msgid ""
 "You might need to install <a href=\"%(url)s\">Visual C++ Redistributable "
 "Packages</a> to run Gammu."
 msgstr ""
+"Du kan behöva installera <a href=\"%(url)s\">Visual C++ Redistributable "
+"Packages</a> för att köra Gammu."
 
 #: html/downloads/programs/python-gammu-source.html:3
 msgid ""
@@ -1147,11 +1471,15 @@ msgid ""
 "development\n"
 "environment for your platform, Gammu and Python.\n"
 msgstr ""
+"\n"
+"Du laddar ner källkoden för python-gammu. För att kompilera den behöver du "
+"en utvecklings-\n"
+"miljö för din plattform, Gammu och Python.\n"
 
 #: html/downloads/programs/python-gammu-source.html:9
 #: html/downloads/programs/python-gammu-win32.html:9 html/python-gammu.html:35
 msgid "The easiest way to install it is using pip:"
-msgstr ""
+msgstr "Enklast installerar du det med pip:"
 
 #: html/downloads/programs/python-gammu-win32.html:3
 msgid ""
@@ -1161,6 +1489,11 @@ msgid ""
 "installer only (.exe), just choose the version matching Python version you "
 "use.\n"
 msgstr ""
+"\n"
+"Du laddar ner binärfiler för python-gammu för Windows. De aktuella "
+"versionerna finns bara som\n"
+"installationsprogram (.exe). Välj den version som motsvarar den Python-"
+"version du använder.\n"
 
 #: html/downloads/programs/wammu-source.html:3
 msgid ""
@@ -1174,6 +1507,14 @@ msgid ""
 "additional features which are listed in INSTALL file in sources. This file\n"
 "also contains more detailed instructions about installing Wammu.\n"
 msgstr ""
+"\n"
+"Du laddar ner Wammus källkod. För att köra Wammu behöver du ha\n"
+"installerat <a href=\"/python-gammu/\">python-gammu</a>,\n"
+"<a href=\"https://www.python.org/\">Python</a> och\n"
+"<a href=\"https://wxpython.org/\">wxPython</a>. Vissa tillvalsfunktioner "
+"har\n"
+"ytterligare krav som anges i filen INSTALL i källkoden. Där finns\n"
+"också mer detaljerade anvisningar för att installera Wammu.\n"
 
 #: html/downloads/programs/wammu-win32.html:3
 msgid ""
@@ -1181,6 +1522,9 @@ msgid ""
 "use your system Python and install dependencies manually, please use pip "
 "tool to install Wammu."
 msgstr ""
+"Du laddar ner Wammus fristående installationsprogram för Windows. Om du vill "
+"använda systemets Python och installera beroendena manuellt kan du "
+"installera Wammu med pip."
 
 #: html/downloads/release.html:8
 #, python-format
@@ -1188,6 +1532,8 @@ msgid ""
 "\n"
 "%(program)s %(version)s\n"
 msgstr ""
+"\n"
+"%(program)s %(version)s\n"
 
 #: html/downloads/release.html:15
 msgid "Changes"
@@ -1199,58 +1545,79 @@ msgid ""
 "\n"
 "Released on %(released)s, see <a href=\"%(url)s\">detailed information</a>.\n"
 msgstr ""
+"\n"
+"Utgiven %(released)s, se <a href=\"%(url)s\">detaljerad information</a>.\n"
 
 #: html/downloads/smalldownloads.html:2
 msgid "Source Downloads"
-msgstr ""
+msgstr "Ladda ner källkod"
 
 #: html/gammu-family.html:9
 msgid ""
 "\n"
 "Command line utility which allows to use all libGammu features.\n"
 msgstr ""
+"\n"
+"Kommandoradsverktyg som ger tillgång till alla funktioner i libGammu.\n"
 
 #: html/gammu-family.html:22
 msgid ""
 "\n"
 "SMS daemon service to receive and send messages automatically.\n"
 msgstr ""
+"\n"
+"SMS-demon som automatiskt tar emot och skickar meddelanden.\n"
 
 #: html/gammu-family.html:35
 msgid ""
 "\n"
 "Python bindings for libGammu, so that you can use it from Python scripts.\n"
 msgstr ""
+"\n"
+"Python-bindningar för libGammu så att du kan använda biblioteket från Python-"
+"skript.\n"
 
 #: html/gammu-family.html:48
 msgid ""
 "\n"
 "Library exporting all Gammu functionality for use in C programs.\n"
 msgstr ""
+"\n"
+"Bibliotek som tillhandahåller alla Gammus funktioner för användning i C-"
+"program.\n"
 
 #: html/gammu-family.html:61
 msgid ""
 "\n"
 "GUI program to manage contacts, todos, calendar and messages in your phone.\n"
 msgstr ""
+"\n"
+"Grafiskt program för att hantera kontakter, uppgifter, kalender och "
+"meddelanden i telefonen.\n"
 
 #: html/gammu-features.html:3
 msgid ""
 "\n"
 "Call listing, initiating and handling\n"
 msgstr ""
+"\n"
+"Lista, starta och hantera samtal\n"
 
 #: html/gammu-features.html:6
 msgid ""
 "\n"
 "SMS retrieval, backup and sending\n"
 msgstr ""
+"\n"
+"Hämta, säkerhetskopiera och skicka SMS\n"
 
 #: html/gammu-features.html:9
 msgid ""
 "\n"
 "MMS retrieval\n"
 msgstr ""
+"\n"
+"Hämta MMS\n"
 
 #: html/gammu-features.html:12
 msgid ""
@@ -1258,6 +1625,9 @@ msgid ""
 "Phonebook listing, export and import (also from standard formats such as\n"
 "vCard)\n"
 msgstr ""
+"\n"
+"Lista, exportera och importera telefonboken (även från standardformat som\n"
+"vCard)\n"
 
 #: html/gammu-features.html:16
 msgid ""
@@ -1266,12 +1636,18 @@ msgid ""
 "such as\n"
 "vCalendar or iCalendar)\n"
 msgstr ""
+"\n"
+"Lista, exportera och importera kalender och uppgifter (även från "
+"standardformat som\n"
+"vCalendar eller iCalendar)\n"
 
 #: html/gammu-features.html:20
 msgid ""
 "\n"
 "Retrieval of phone and network information\n"
 msgstr ""
+"\n"
+"Hämta telefon- och nätverksinformation\n"
 
 #: html/gammu-features.html:23
 msgid ""
@@ -1279,6 +1655,10 @@ msgid ""
 "Access to phone file system (note that some phones work also as USB storage\n"
 "devices and those are not accessible through Gammu)\n"
 msgstr ""
+"\n"
+"Åtkomst till telefonens filsystem (observera att vissa telefoner också "
+"fungerar som USB-lagrings-\n"
+"enheter och då inte kan nås via Gammu)\n"
 
 #: html/gammu.html:14
 msgid ""
@@ -1288,6 +1668,10 @@ msgid ""
 "top\n"
 "of <a href=\"/libgammu/\">libGammu</a>.\n"
 msgstr ""
+"\n"
+"Gammu är namnet på både projektet och kommandoradsverktyget\n"
+"som du kan använda för att styra telefonen. Det är\n"
+"skrivet i C och bygger på <a href=\"/libgammu/\">libGammu</a>.\n"
 
 #: html/gammu.html:22
 msgid ""
@@ -1299,6 +1683,12 @@ msgid ""
 "various\n"
 "phones. Generally following features are supported:\n"
 msgstr ""
+"\n"
+"Gammus kommandoradsverktyg ger tillgång till många av telefonens\n"
+"funktioner, men stödet varierar mellan telefoner. På\n"
+"<a href=\"/phones/\">Gammus telefondatabas</a> kan du läsa användarnas "
+"erfarenheter\n"
+"av olika telefoner. I allmänhet stöds följande funktioner:\n"
 
 #: html/gammu.html:33
 msgid ""
@@ -1311,6 +1701,14 @@ msgid ""
 "Gammu\n"
 "from the \"Heretics of Dune\" book written by Frank Herbert exists.\n"
 msgstr ""
+"\n"
+"Projektet började som en avknoppning av Gnokii och hette MyGnokii2 fram "
+"till\n"
+"version 0.58. Sedan behövdes ett bättre namn och Gammu valdes som "
+"förkortning av\n"
+"Gammu All Mobile Management Utilities, utan kännedom om att Gammu också "
+"finns\n"
+"i boken ”Heretics of Dune” av Frank Herbert.\n"
 
 #: html/gammu.html:42
 msgid ""
@@ -1321,6 +1719,13 @@ msgid ""
 "bindings</a> which you can use to develop own application accessing mobile\n"
 "phone.\n"
 msgstr ""
+"\n"
+"Gammu-paketet innehåller förutom denna binärfil även\n"
+"<a href=\"/smsd/\">Gammu SMS Daemon</a>,\n"
+"<a href=\"/libgammu/\">Gammu-biblioteket</a> och <a href=\"/python-gammu/\">"
+"Python-\n"
+"bindningar</a> som du kan använda för\n"
+"att utveckla egna program som når mobiltelefonen.\n"
 
 #: html/gammu.html:55
 msgid ""
@@ -1329,6 +1734,9 @@ msgid ""
 "use\n"
 "it.\n"
 msgstr ""
+"\n"
+"Ladda bara ner <a href=\"/download/gammu/\">Gammu</a>\n"
+"för din plattform och använd det.\n"
 
 #: html/gammu.html:63
 msgid ""
@@ -1341,6 +1749,14 @@ msgid ""
 "(the\n"
 "configuration file)</a>.\n"
 msgstr ""
+"\n"
+"Den bästa dokumentationen finns i <a href=\"https://docs.gammu.org/\">Gammu-"
+"handboken</a>,\n"
+"som följer med programmet. Du kan också läsa dokumentationen på nätet\n"
+"för <a href=\"https://docs.gammu.org/gammu/\">gammu (huvud- programmet)</a> "
+"och\n"
+"<a href=\"https://docs.gammu.org/config/\">gammu-rc (konfigurations- filen)</"
+"a>.\n"
 
 #: html/gammu.html:72 html/wammu.html:67
 msgid ""
@@ -1348,26 +1764,28 @@ msgid ""
 "Check also <a href=\"https://docs.gammu.org/faq/\">Frequently Asked "
 "Questions</a>.\n"
 msgstr ""
+"\n"
+"Läs också <a href=\"https://docs.gammu.org/faq/\">Vanliga frågor</a>.\n"
 
 #: html/gammu.html:77 html/libgammu.html:55 html/python-gammu.html:80
 #: html/smsd.html:81 html/wammu.html:72
 msgid "Source code and issue tracker"
-msgstr ""
+msgstr "Källkod och felspårare"
 
 #: html/gammu.html:79 html/libgammu.html:57 html/python-gammu.html:82
 #: html/smsd.html:83
 msgid "Both source code and issue tracker are hosted on GitHub:"
-msgstr ""
+msgstr "Både källkoden och felspåraren finns på GitHub:"
 
 #: html/gammu.html:82 html/libgammu.html:60 html/python-gammu.html:85
 #: html/smsd.html:86 html/wammu.html:82
 msgid "Code repository"
-msgstr ""
+msgstr "Kodförråd"
 
 #: html/gammu.html:83 html/libgammu.html:61 html/python-gammu.html:86
 #: html/smsd.html:87 html/wammu.html:83
 msgid "Issue tracker"
-msgstr ""
+msgstr "Felspårare"
 
 #: html/gammu.html:86 html/libgammu.html:64 html/python-gammu.html:89
 #: html/smsd.html:90 html/wammu.html:86
@@ -1376,7 +1794,7 @@ msgstr "Vidare information"
 
 #: html/index.html:4
 msgid "Wammu and Gammu"
-msgstr ""
+msgstr "Wammu och Gammu"
 
 #: html/index.html:10
 msgid ""
@@ -1392,6 +1810,15 @@ msgid ""
 "many\n"
 "different vendors.\n"
 msgstr ""
+"\n"
+"<a href=\"/gammu/\">Gammu</a> ger åtkomst till mobiltelefoner via\n"
+"kommandoraden och biblioteket, medan <a href=\"/python-gammu/\">python-"
+"gammu</a>\n"
+"ger Python-program samma möjligheter.\n"
+"<a href=\"/smsd/\">Gammu SMSD</a> är en tjänst för att skicka och ta\n"
+"emot stora mängder SMS. De bygger på <a href=\"/libgammu/\">Gammu-"
+"biblioteket</a>,\n"
+"som stöder telefoner från många tillverkare.\n"
 
 #: html/index.html:31
 msgid "Sponsors"
@@ -1399,7 +1826,7 @@ msgstr "Sponsorer"
 
 #: html/index.html:34
 msgid "Support us on GitHub to get listed here!"
-msgstr ""
+msgstr "Stöd oss på GitHub för att bli listad här!"
 
 # msgid "Not supported id: %s"
 #: html/index.html:38
@@ -1408,7 +1835,7 @@ msgstr "Aktuella stödgivare:"
 
 #: html/libgammu.html:4 html/libgammu.html:7
 msgid "libGammu"
-msgstr ""
+msgstr "libGammu"
 
 #: html/libgammu.html:10
 msgid ""
@@ -1418,6 +1845,12 @@ msgid ""
 "Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others). Using this\n"
 "library you can talk to any phone using standard API.\n"
 msgstr ""
+"\n"
+"libGammu är kärnbiblioteket i Gammu-projektet. Det erbjuder ett\n"
+"abstraktionslager för olika mobiltelefoner från olika tillverkare (bland "
+"annat\n"
+"Nokia, Sony Ericsson, Motorola, Samsung, Siemens och Huawei). Med\n"
+"biblioteket kan du kommunicera med telefonerna via ett standardiserat API.\n"
 
 #: html/libgammu.html:20
 msgid ""
@@ -1426,6 +1859,9 @@ msgid ""
 "others\n"
 "it provides following features:\n"
 msgstr ""
+"\n"
+"API:et ger tillgång till telefonens funktioner och erbjuder bland annat\n"
+"följande funktioner:\n"
 
 #: html/libgammu.html:29
 msgid ""
@@ -1434,6 +1870,10 @@ msgid ""
 "or <a\n"
 "href=\"/smsd/\">Gammu SMS Daemon</a>.\n"
 msgstr ""
+"\n"
+"Biblioteket används av alla övriga verktyg, exempelvis <a href=\"/gammu/\">"
+"Gammu</a> och <a\n"
+"href=\"/smsd/\">Gammu SMS Daemon</a>.\n"
 
 #: html/libgammu.html:39
 msgid ""
@@ -1442,6 +1882,10 @@ msgid ""
 "a> so to download\n"
 "it just get <a href=\"/download/gammu/\">Gammu</a>.\n"
 msgstr ""
+"\n"
+"Biblioteket distribueras som en del av <a href=\"/gammu/\">Gammu</a>. För "
+"att hämta det\n"
+"laddar du därför bara ner <a href=\"/download/gammu/\">Gammu</a>.\n"
 
 #: html/libgammu.html:48
 msgid ""
@@ -1451,10 +1895,15 @@ msgid ""
 "href=\"/docs/devel/internals/\">internal documentation</a>. Please check <a\n"
 "href=\"/docs/devel/\">developer documentation page</a> for more details.\n"
 msgstr ""
+"\n"
+"Här finns <a href=\"/docs/devel/api/\">API-dokumentation</a> och\n"
+"<a href=\"/docs/devel/internals/\">intern dokumentation</a>. Mer "
+"information\n"
+"finns på <a href=\"/docs/devel/\">sidan med utvecklardokumentation</a>.\n"
 
 #: html/license.html:4 html/license.html:7
 msgid "Wammu and Gammu License"
-msgstr ""
+msgstr "Licens för Wammu och Gammu"
 
 #: html/license.html:10
 msgid ""
@@ -1463,6 +1912,10 @@ msgid ""
 "href=\"https://www.gnu.org/licenses/gpl-2.0.html\">GNU General\n"
 "Public License, version 2</a>.\n"
 msgstr ""
+"\n"
+"Gammu, python-gammu och Wammu ges ut under <a\n"
+"href=\"https://www.gnu.org/licenses/gpl-2.0.html\">GNU General\n"
+"Public License, version 2</a>.\n"
 
 #: html/license.html:18
 msgid ""
@@ -1500,10 +1953,15 @@ msgid ""
 "Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, "
 "USA.\n"
 msgstr ""
+"\n"
+"Du bör ha fått en kopia av GNU General Public License\n"
+"tillsammans med programmet. Om inte, skriv till Free Software\n"
+"Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, "
+"USA.\n"
 
 #: html/license.html:44
 msgid "Website License"
-msgstr ""
+msgstr "Webbplatsens licens"
 
 #: html/license.html:47
 msgid ""
@@ -1512,6 +1970,10 @@ msgid ""
 "href=\"https://www.gnu.org/licenses/gpl-2.0.html\">GNU General\n"
 "Public License, version 2 or later</a>.\n"
 msgstr ""
+"\n"
+"Webbplatsens kod ges ut under <a\n"
+"href=\"https://www.gnu.org/licenses/gpl-2.0.html\">GNU General\n"
+"Public License, version 2 eller senare</a>.\n"
 
 #: html/license.html:55
 msgid ""
@@ -1521,10 +1983,15 @@ msgid ""
 "as published by the Free Software Foundation; either version 2\n"
 "of the License, or (at your option) any later version.\n"
 msgstr ""
+"\n"
+"Detta program är fri programvara. Du får vidaredistribuera och/eller\n"
+"modifiera det enligt villkoren i GNU General Public License,\n"
+"som publicerats av Free Software Foundation, antingen version 2\n"
+"av licensen eller, om du så vill, någon senare version.\n"
 
 #: html/license.html:80
 msgid "Website Content"
-msgstr ""
+msgstr "Webbplatsens innehåll"
 
 #: html/license.html:83
 msgid ""
@@ -1534,6 +2001,11 @@ msgid ""
 "Commons\n"
 "Attribution-Share Alike 3.0 Unported</a>.\n"
 msgstr ""
+"\n"
+"Webbplatsens innehåll ges ut under licensen\n"
+"<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">Creative "
+"Commons\n"
+"Erkännande-DelaLika 3.0 Unported</a>.\n"
 
 #: html/license.html:91
 msgid ""
@@ -1541,10 +2013,14 @@ msgid ""
 "All products mentioned on these pages are trademarks of their respective\n"
 "owners, where appropriate.\n"
 msgstr ""
+"\n"
+"Alla produkter som nämns på dessa sidor är i förekommande fall varumärken "
+"som tillhör sina respektive\n"
+"ägarna.\n"
 
 #: html/links/index.html:4 html/links/index.html:7
 msgid "Third Party Applications using Gammu"
-msgstr ""
+msgstr "Tredjepartsprogram som använder Gammu"
 
 #: html/links/index.html:22
 msgid "Website:"
@@ -1552,20 +2028,20 @@ msgstr "Webbplats:"
 
 #: html/news/contrib_index.html:4 html/news/contrib_index.html:6
 msgid "Third Party News"
-msgstr ""
+msgstr "Nyheter från tredje part"
 
 #: html/news/entry.html:4 html/news/index.html:5 html/news/index.html:12
 #: news/feeds.py:17
 msgid "Wammu and Gammu News"
-msgstr ""
+msgstr "Nyheter om Wammu och Gammu"
 
 #: html/news/gammu_index.html:4 html/news/gammu_index.html:6
 msgid "Gammu News"
-msgstr ""
+msgstr "Gammu-nyheter"
 
 #: html/news/index.html:8 html/phonedb/index.html:59
 msgid "RSS"
-msgstr ""
+msgstr "RSS"
 
 #: html/news/published.html:4
 #, python-format
@@ -1573,14 +2049,16 @@ msgid ""
 "\n"
 "Published on %(date)s by <a href=\"mailto:%(email)s\">%(author)s</a>\n"
 msgstr ""
+"\n"
+"Publicerad %(date)s av <a href=\"mailto:%(email)s\">%(author)s</a>\n"
 
 #: html/news/python-gammu_index.html:4 html/news/python-gammu_index.html:6
 msgid "python-gammu news"
-msgstr ""
+msgstr "Nyheter om python-gammu"
 
 #: html/news/wammu_index.html:4 html/news/wammu_index.html:6
 msgid "Wammu News"
-msgstr ""
+msgstr "Wammu-nyheter"
 
 #: html/phonedb/body.html:3
 msgid "Supported Features"
@@ -1588,15 +2066,15 @@ msgstr "Funktioner som stöds"
 
 #: html/phonedb/body.html:13
 msgid "No features reported as working!"
-msgstr ""
+msgstr "Inga funktioner har rapporterats fungera!"
 
 #: html/phonedb/body.html:27
 msgid "Phone is reported not to be supported!"
-msgstr ""
+msgstr "Telefonen har rapporterats sakna stöd!"
 
 #: html/phonedb/body.html:34
 msgid "Reporter Note"
-msgstr ""
+msgstr "Rapportörens anteckning"
 
 #: html/phonedb/index.html:5 html/phonedb/new.html:4 html/phonedb/phone.html:4
 #: html/phonedb/search.html:4
@@ -1604,6 +2082,8 @@ msgid ""
 "Database of supported phones in Gammu and Wammu, the software for managing "
 "GSM cell phones."
 msgstr ""
+"Databas över telefoner som stöds av Gammu och Wammu, program för hantering "
+"av GSM-mobiler."
 
 #: html/phonedb/index.html:6 html/phonedb/index.html:10 html/phonedb/new.html:5
 #: html/phonedb/phone.html:6 html/phonedb/search.html:5
@@ -1617,6 +2097,10 @@ msgid ""
 "\">Gammu library</a>. To add model browse to manufacturer page, look whether "
 "model hasn't been entered yet and enter new model."
 msgstr ""
+"Här samlar vi en lista över telefoner som stöds av <a href=\"/libgammu/\">"
+"Gammu-biblioteket</a>. Om du vill lägga till en modell går du till "
+"tillverkarens sida, kontrollerar att modellen inte redan finns och lägger "
+"sedan till den."
 
 #: html/phonedb/index.html:16
 msgid ""
@@ -1627,12 +2111,21 @@ msgid ""
 "href=\"https://github.com/gammu/gammu/discussions\">Gammu discussion\n"
 "forum</a> is open to questions about supported phones.\n"
 msgstr ""
+"\n"
+"Listan fylls i av användarna och vi kan därför inte garantera att\n"
+"uppgifterna är korrekta och exakta. Om författaren har valt att\n"
+"publicera sin e-postadress kan du fråga om fler detaljer. Du kan\n"
+"också ställa frågor om telefoner som stöds på\n"
+"<a href=\"https://github.com/gammu/gammu/discussions\">Gammus "
+"diskussionsforum</a>.\n"
 
 #: html/phonedb/index.html:25
 msgid ""
 "You can find general information about <a href=\"https://docs.gammu.org/faq/"
 "config.html\">configuring Gammu in FAQ</a>."
 msgstr ""
+"Allmän information om <a href=\"https://docs.gammu.org/faq/config.html\">hur "
+"du konfigurerar Gammu finns i vanliga frågor</a>."
 
 #: html/phonedb/index.html:28
 msgid ""
@@ -1640,6 +2133,9 @@ msgid ""
 "As this list is updated by users, you are welcome to <strong><a href=\"/"
 "phones/new/\">add new records</a></strong>.\n"
 msgstr ""
+"\n"
+"Eftersom användarna uppdaterar listan får du gärna <strong><a href=\"/phones/"
+"new/\">lägga till nya poster</a></strong>.\n"
 
 #: html/phonedb/index.html:33
 msgid ""
@@ -1651,6 +2147,13 @@ msgid ""
 "to\n"
 "phone to get some functionality, newer ones do not have support so far.\n"
 msgstr ""
+"\n"
+"I allmänhet bör alla telefoner som stöder AT-kommandon eller IrMC fungera.\n"
+"Detsamma gäller Nokia-telefoner med Nokia OS. Stödet för Symbian-telefoner "
+"är\n"
+"begränsat. För modeller med Symbian 9.0 och äldre kan du installera "
+"gnapplet\n"
+"i telefonen för att få vissa funktioner. Nyare versioner saknar ännu stöd.\n"
 
 #: html/phonedb/index.html:41
 msgid "Manufacturers"
@@ -1658,11 +2161,11 @@ msgstr "Tillverkare"
 
 #: html/phonedb/index.html:62
 msgid "Recently Added Phones"
-msgstr ""
+msgstr "Nyligen tillagda telefoner"
 
 #: html/phonedb/index.html:65 html/phonedb/index.html:81 phonedb/charts.py:101
 msgid "Phone Records Summary"
-msgstr ""
+msgstr "Sammanfattning av telefonposter"
 
 #: html/phonedb/index.html:69
 msgid ""
@@ -1671,10 +2174,14 @@ msgid ""
 "evolves over time. The rough step at the beginning is caused by absence of\n"
 "timestamp data.\n"
 msgstr ""
+"\n"
+"Diagrammet nedan visar hur antalet poster i\n"
+"telefondatabasen förändrats med tiden. Det ojämna\n"
+"steget i början beror på att tidsstämplar saknas.\n"
 
 #: html/phonedb/index.html:84
 msgid "Download all data as CSV"
-msgstr ""
+msgstr "Ladda ner alla data som CSV"
 
 #: html/phonedb/list.html:5
 msgid "Name"
@@ -1690,11 +2197,11 @@ msgstr "Funktioner som stöds"
 
 #: html/phonedb/list.html:14
 msgid "This entry has been approved by project."
-msgstr ""
+msgstr "Projektet har godkänt den här posten."
 
 #: html/phonedb/list.html:14 phonedb/models.py:29
 msgid "Approved"
-msgstr ""
+msgstr "Godkänd"
 
 # msgid "Not supported id: %s"
 #: html/phonedb/list.html:27
@@ -1703,12 +2210,12 @@ msgstr "Stöds inte"
 
 #: html/phonedb/new.html:5 html/phonedb/new.html:12 html/phonedb/new.html:15
 msgid "Create New Record"
-msgstr ""
+msgstr "Skapa ny post"
 
 #: html/phonedb/new.html:10 html/phonedb/phone.html:11
 #: html/phonedb/search.html:10 html/phonedb/vendor.html:12
 msgid "Home"
-msgstr ""
+msgstr "Start"
 
 #: html/phonedb/new.html:11 html/phonedb/phone.html:12
 #: html/phonedb/search.html:11 html/phonedb/vendor.html:13
@@ -1722,6 +2229,10 @@ msgid ""
 "not bug tracking system. Should you have any problems with Gammu, please\n"
 "<a href=\"/support/bugs/\">report them in the bug tracker</a>.\n"
 msgstr ""
+"\n"
+"Tack för att du förbättrar Gammus telefondatabas. Observera\n"
+"att den här inte är en felspårare. Om du har problem med Gammu,\n"
+"<a href=\"/support/bugs/\">rapportera dem i felspåraren</a>.\n"
 
 #: html/phonedb/new.html:26
 msgid ""
@@ -1731,14 +2242,19 @@ msgid ""
 "contact you in case they want to test something with your phone or want to\n"
 "clarify some things you have entered.\n"
 msgstr ""
+"\n"
+"E-postadress och namn är frivilliga. Du kan välja hur och\n"
+"om adressen ska visas för besökare. Gammus utvecklare kan\n"
+"använda adressen för att kontakta dig om de vill testa\n"
+"något med din telefon eller reda ut något du har angett.\n"
 
 #: html/phonedb/new.html:38
 msgid "Save"
-msgstr ""
+msgstr "Spara"
 
 #: html/phonedb/new.html:40
 msgid "Please enter text 'nospam':"
-msgstr ""
+msgstr "Ange texten 'nospam':"
 
 #: html/phonedb/phone.html:17
 msgid "Edit"
@@ -1750,7 +2266,7 @@ msgstr "Ta bort"
 
 #: html/phonedb/phone.html:22
 msgid "Approve"
-msgstr ""
+msgstr "Godkänn"
 
 #: html/phonedb/phone.html:30
 msgid ""
@@ -1759,6 +2275,9 @@ msgid ""
 "other\n"
 "records for same model (you can see them on bottom of the page).\n"
 msgstr ""
+"\n"
+"Den här posten har avvisats av någon anledning. Du kan kontrollera andra\n"
+"poster för samma modell längst ner på sidan.\n"
 
 #: html/phonedb/phone.html:38
 msgid ""
@@ -1769,6 +2288,10 @@ msgid ""
 "them\n"
 "on right side).\n"
 msgstr ""
+"\n"
+"Den här posten har ännu inte godkänts. Den kan\n"
+"innehålla felaktig information eller så finns\n"
+"det bättre poster för samma modell till höger.\n"
 
 #: html/phonedb/phone.html:47
 #, python-format
@@ -1781,16 +2304,24 @@ msgid ""
 "All records were filled in by users and there is no guarantee that they are\n"
 "correct.\n"
 msgstr ""
+"\n"
+"Om posten innehåller felaktiga uppgifter kan du\n"
+"<a href=\"/phones/new/?vendor=%(vendor)s&amp;name=%(phone)s\">lägga\n"
+"till en ny post</a> med rätt uppgifter. Den ersätter den\n"
+"gamla efter granskning. Alla poster har fyllts i av användare\n"
+"och det finns ingen garanti för att de är korrekta.\n"
 
 #: html/phonedb/phone.html:57
 msgid ""
 "\n"
 "More information about phone might be available on following sites:\n"
 msgstr ""
+"\n"
+"Mer information om telefonen kan finnas på följande webbplatser:\n"
 
 #: html/phonedb/phone.html:70
 msgid "About entry"
-msgstr ""
+msgstr "Om posten"
 
 #: html/phonedb/phone.html:73
 #, python-format
@@ -1798,6 +2329,8 @@ msgid ""
 "\n"
 "Created by %(author)s on %(created)s.\n"
 msgstr ""
+"\n"
+"Skapad av %(author)s den %(created)s.\n"
 
 #: html/phonedb/phone.html:79
 #, python-format
@@ -1805,6 +2338,8 @@ msgid ""
 "\n"
 "Created on %(created)s.\n"
 msgstr ""
+"\n"
+"Skapad den %(created)s.\n"
 
 #: html/phonedb/phone.html:86
 #, python-format
@@ -1812,10 +2347,12 @@ msgid ""
 "\n"
 "Tested with Gammu %(version)s.\n"
 msgstr ""
+"\n"
+"Testad med Gammu %(version)s.\n"
 
 #: html/phonedb/phone.html:93
 msgid "Similar Phones"
-msgstr ""
+msgstr "Liknande telefoner"
 
 #: html/phonedb/search.html:5 html/phonedb/search.html:16
 msgid "Search Results"
@@ -1827,6 +2364,8 @@ msgid ""
 "\n"
 "Found %(count)s results matching your query.\n"
 msgstr ""
+"\n"
+"Hittade %(count)s resultat som matchar din sökning.\n"
 
 #: html/phonedb/vendor.html:5
 #, python-format
@@ -1834,10 +2373,12 @@ msgid ""
 "Database of supported phones from %(vendor_name)s in Gammu and Wammu, the "
 "software for managing GSM cell phones."
 msgstr ""
+"Databas över telefoner från %(vendor_name)s som stöds av Gammu och Wammu, "
+"program för hantering av GSM-mobiler."
 
 #: html/phonedb/vendor.html:15
 msgid "Add new record"
-msgstr ""
+msgstr "Lägg till ny post"
 
 #: html/phonedb/vendor.html:26
 #, python-format
@@ -1848,13 +2389,19 @@ msgid_plural ""
 "\n"
 "There are currently %(count)s phone records from this vendor.\n"
 msgstr[0] ""
+"\n"
+"Det finns för närvarande %(count)s telefonpost från den här tillverkaren.\n"
 msgstr[1] ""
+"\n"
+"Det finns för närvarande %(count)s telefonposter från den här tillverkaren.\n"
 
 #: html/phonedb/vendor.html:32
 msgid ""
 "\n"
 "There is currently none phone record from this vendor!\n"
 msgstr ""
+"\n"
+"Det finns för närvarande inga telefonposter från den här tillverkaren!\n"
 
 #: html/phonedb/vendor.html:37
 #, python-format
@@ -1864,14 +2411,18 @@ msgid ""
 "vendor=%(slug)s\">add new one</a>, they will be reviewed and the\n"
 "old ones will get deleted eventually.\n"
 msgstr ""
+"\n"
+"För att ändra befintliga poster kan du <a href=\"/phones/new/?vendor=%(slug)"
+"s\">lägga\n"
+"till en ny</a>. De nya granskas och de gamla tas så småningom bort.\n"
 
 #: html/python-gammu.html:4
 msgid "Python bindings form Gammu, the software for managing GSM cell phones."
-msgstr ""
+msgstr "Python-bindningar för Gammu, programmet för hantering av GSM-mobiler."
 
 #: html/python-gammu.html:6 html/python-gammu.html:13
 msgid "Python bindings for Gammu"
-msgstr ""
+msgstr "Python-bindningar för Gammu"
 
 #: html/python-gammu.html:16
 msgid ""
@@ -1880,6 +2431,10 @@ msgid ""
 "href=\"/libgammu/\">Gammu</a> functionality from <a\n"
 "href=\"https://python.org\">Python</a> language.\n"
 msgstr ""
+"\n"
+"Gammu innehåller också Python-bindningar som låter dig\n"
+"använda de flesta funktionerna i <a href=\"/libgammu/\">Gammu</a>\n"
+"från språket <a href=\"https://python.org\">Python</a>.\n"
 
 #: html/python-gammu.html:27
 msgid ""
@@ -1890,10 +2445,16 @@ msgid ""
 "package, the daemon might be included in separate binary package in your\n"
 "distribution, try looking for something like <code>python-gammu</code>.\n"
 msgstr ""
+"\n"
+"Python-modulen är nu fristående, så <a href=\"/download/python-gammu/\">"
+"ladda\n"
+"ner den separat</a>. Om du vill använda ett\n"
+"binärpaket kan det finnas ett separat paket i din distribution.\n"
+"Leta då efter något i stil med <code>python-gammu</code>.\n"
 
 #: html/python-gammu.html:39
 msgid "Example"
-msgstr ""
+msgstr "Exempel"
 
 #: html/python-gammu.html:42
 msgid ""
@@ -1901,6 +2462,10 @@ msgid ""
 "Using python-gammu is quite simple, for example sending of the text message\n"
 "can be done by following snippet:\n"
 msgstr ""
+"\n"
+"Det är enkelt att använda python-gammu. Du kan till exempel skicka ett "
+"textmeddelande\n"
+"med följande kodavsnitt:\n"
 
 #: html/python-gammu.html:66
 msgid ""
@@ -1910,6 +2475,12 @@ msgid ""
 "href=\"/docs/devel/api/\">libGammu documentation</a>. Please check <a\n"
 "href=\"/docs/devel/\">developer documentation page</a> for more details.\n"
 msgstr ""
+"\n"
+"<a href=\"/docs/devel/python/\">API-dokumentation</a> finns\n"
+"tillgänglig, och du kan även ha nytta av\n"
+"<a href=\"/docs/devel/api/\">libGammu-dokumentationen</a>. Mer information "
+"finns på\n"
+"<a href=\"/docs/devel/\">sidan med utvecklardokumentation</a>.\n"
 
 #: html/python-gammu.html:75
 msgid ""
@@ -1917,65 +2488,71 @@ msgid ""
 "Check also <a href=\"https://docs.gammu.org/faq/python.html\">Frequently "
 "Asked Questions</a>.\n"
 msgstr ""
+"\n"
+"Läs också <a href=\"https://docs.gammu.org/faq/python.html\">Vanliga frågor</"
+"a>.\n"
 
 #: html/python-gammu.html:91 html/sidebars/gammu.html:4
 #: html/sidebars/wammu.html:4
 msgid "Downloads"
-msgstr ""
+msgstr "Nedladdningar"
 
 #: html/s60.html:4 html/s60.html:7
 msgid "Series60 remote applet installation"
-msgstr ""
+msgstr "Fjärrinstallation av miniprogram för Series60"
 
 #: html/s60.html:9
 msgid "To install the applet to your phone, download following files:"
 msgstr ""
+"Ladda ner följande filer för att installera miniprogrammet på telefonen."
 
 #: html/s60.html:17
 msgid "Support libraries required to be installed on older phones:"
-msgstr ""
+msgstr "Stödbibliotek som måste installeras på äldre telefoner:"
 
 #: html/s60.html:25
 msgid ""
 "See <a href=\"https://docs.gammu.org/protocol/s60.html\">documentation</a> "
 "for more information."
 msgstr ""
+"Se <a href=\"https://docs.gammu.org/protocol/s60.html\">dokumentationen</a> "
+"för mer information."
 
 #: html/screenshots/contrib_index.html:4 html/screenshots/contrib_index.html:6
 msgid "Third Party Screenshots"
-msgstr ""
+msgstr "Skärmbilder från tredje part"
 
 #: html/screenshots/gammu_index.html:4 html/screenshots/gammu_index.html:6
 msgid "Gammu Screenshots"
-msgstr ""
+msgstr "Skärmbilder av Gammu"
 
 #: html/screenshots/index.html:4 html/screenshots/index.html:8
 msgid "Wammu and Gammu Screenshots"
-msgstr ""
+msgstr "Skärmbilder av Wammu och Gammu"
 
 #: html/screenshots/wammu_index.html:4 html/screenshots/wammu_index.html:6
 msgid "Wammu Screenshots"
-msgstr ""
+msgstr "Skärmbilder av Wammu"
 
 #: html/shortnews.html:4
 msgid "News archive"
-msgstr ""
+msgstr "Nyhetsarkiv"
 
 #: html/shortnews.html:4
 msgid "Latest News"
-msgstr ""
+msgstr "Senaste nytt"
 
 #: html/sidebars/common.html:4
 msgid "How to contribute"
-msgstr ""
+msgstr "Hur du bidrar"
 
 #: html/smsd.html:4
 msgid "Gammu SMS Daemon, the software for mass processing SMS messages."
-msgstr ""
+msgstr "Gammu SMS Daemon, ett program för masshantering av SMS."
 
 #: html/smsd.html:6 html/smsd.html:13
 msgid "Gammu SMSD"
-msgstr ""
+msgstr "Gammu SMSD"
 
 #: html/smsd.html:16
 msgid ""
@@ -1988,6 +2565,13 @@ msgid ""
 "sent\n"
 "messages and automatically process them.\n"
 msgstr ""
+"\n"
+"Gammu SMS Daemon är ett program som regelbundet söker efter mottagna\n"
+"meddelanden i ett GSM-modem, lagrar dem på angiven plats och skickar "
+"meddelanden som köats i\n"
+"lagringen. Det passar för att hantera och automatiskt bearbeta stora mängder "
+"mottagna eller skickade\n"
+"meddelanden.\n"
 
 #: html/smsd.html:25
 msgid ""
@@ -2002,6 +2586,15 @@ msgid ""
 "is\n"
 "currently not available in Windows builds).\n"
 msgstr ""
+"\n"
+"Du kan för närvarande lagra mottagna meddelanden i filer eller i olika\n"
+"databaser. <a href=\"https://docs.gammu.org/smsd/mysql.html\">MySQL</a>\n"
+"och <a href=\"https://docs.gammu.org/smsd/pgsql.html\">PostgreSQL</a>\n"
+"stöds direkt och många andra databaser (bland annat SQLite, Microsoft\n"
+"Access och Oracle) via <a href=\"https://docs.gammu.org/smsd/odbc.html\">"
+"ODBC</a>\n"
+"eller <a href=\"https://docs.gammu.org/smsd/dbi.html\">libdbi</a>\n"
+"(stödet för libdbi saknas för närvarande i Windows-byggen).\n"
 
 #: html/smsd.html:37
 msgid ""
@@ -2012,6 +2605,12 @@ msgid ""
 "monitor.html\"><code>gammu-smsd-monitor</code></a> which\n"
 "allows you to monitor current status of SMS Daemon or phone.\n"
 msgstr ""
+"\n"
+"Paketet innehåller också verktyget <a href=\"https://docs.gammu.org/smsd/"
+"inject.html\"><code>gammu-smsd-inject</code></a>,\n"
+"som hjälper dig att skapa långa textmeddelanden, och <a href=\"https://"
+"docs.gammu.org/smsd/monitor.html\"><code>gammu-smsd-monitor</code></a>,\n"
+"som låter dig övervaka aktuell status för SMS-demonen eller telefonen.\n"
 
 #: html/smsd.html:45
 msgid ""
@@ -2025,6 +2624,13 @@ msgid ""
 "it\n"
 "looks like.\n"
 msgstr ""
+"\n"
+"För att hantera meddelanden i databasen kan du använda gränssnittet\n"
+"<a href=\"https://kalkun.sourceforge.io/\">Kalkun</a>, som ger\n"
+"dig ett webbgränssnitt för meddelanden och telefonboken. Det\n"
+"fungerar med MySQL, PostgreSQL och SQLite3. Se\n"
+"<a href=\"/screenshots/contrib/\">skärmbilderna</a> för att få en bild av "
+"gränssnittet.\n"
 
 #: html/smsd.html:58
 msgid ""
@@ -2036,6 +2642,12 @@ msgid ""
 "package, the daemon might be included in separate binary package in your\n"
 "distribution, try looking for something like <code>gammu-smsd</code>.\n"
 msgstr ""
+"\n"
+"SMS Daemon distribueras som en del av <a href=\"/gammu/\">Gammu</a>,\n"
+"så för att hämta det laddar du bara ner <a href=\"/download/gammu/\">Gammu</"
+"a>.\n"
+"I din distribution kan demonen ingå i ett separat binär-\n"
+"paket. Leta då efter något i stil med <code>gammu-smsd</code>.\n"
 
 #: html/smsd.html:68
 msgid ""
@@ -2046,6 +2658,12 @@ msgid ""
 "in <a href=\"https://docs.gammu.org/\">The Gammu Manual</a> which is "
 "distributed with the program.\n"
 msgstr ""
+"\n"
+"Avsnittet <a href=\"https://docs.gammu.org/smsd/\">SMS-demonen i Gammu-"
+"handboken</a>\n"
+"beskriver hur du använder SMSD. Liknande dokumentation finns i\n"
+"<a href=\"https://docs.gammu.org/\">Gammu-handboken</a>, som följer med "
+"programmet.\n"
 
 #: html/smsd.html:76
 msgid ""
@@ -2053,10 +2671,13 @@ msgid ""
 "Check also <a href=\"https://docs.gammu.org/faq/smsd.html\">Frequently Asked "
 "Questions</a>.\n"
 msgstr ""
+"\n"
+"Läs också <a href=\"https://docs.gammu.org/faq/smsd.html\">Vanliga frågor</a>"
+".\n"
 
 #: html/support/bugs.html:4 html/support/bugs.html:8
 msgid "Reporting Bugs in Wammu and Gammu"
-msgstr ""
+msgstr "Rapportera fel i Wammu och Gammu"
 
 #: html/support/bugs.html:11
 msgid ""
@@ -2067,10 +2688,17 @@ msgid ""
 "for the developer to investigate the problem. The most important things to\n"
 "include are:\n"
 msgstr ""
+"\n"
+"Använd felspåraren på GitHub för att rapportera\n"
+"fel eller önska nya funktioner. Se till att\n"
+"du tar med all information som utvecklaren behöver\n"
+"för att undersöka problemet. Viktigast är:\n"
 
 #: html/support/bugs.html:21
 msgid "<strong>Gammu version</strong> might rule out already fixed issues."
 msgstr ""
+"<strong>Gammu-versionen</strong> kan hjälpa till att utesluta fel som redan "
+"har rättats."
 
 #: html/support/bugs.html:24
 msgid ""
@@ -2078,6 +2706,8 @@ msgid ""
 "<strong>Phone information</strong> such as manufacturer and model are really "
 "necessary.\n"
 msgstr ""
+"\n"
+"<strong>Telefonuppgifter</strong> som tillverkare och modell är nödvändiga.\n"
 
 #: html/support/bugs.html:29
 msgid ""
@@ -2086,6 +2716,10 @@ msgid ""
 "do you use Windows, some Linux\n"
 "distribution, Mac OS X, BSD?\n"
 msgstr ""
+"\n"
+"Information om ditt <strong>operativsystem</strong> och dess version. "
+"Använder du Windows, en Linux-\n"
+"distribution, Mac OS X eller BSD?\n"
 
 #: html/support/bugs.html:35
 msgid ""
@@ -2093,6 +2727,10 @@ msgid ""
 "Configuration you use, you can just include Gammu <strong>configuration\n"
 "file</strong>.\n"
 msgstr ""
+"\n"
+"Vilken konfiguration du använder. Du kan bifoga Gammus <strong>"
+"konfigurations-\n"
+"fil</strong>.\n"
 
 #: html/support/bugs.html:41
 msgid ""
@@ -2100,14 +2738,17 @@ msgid ""
 "<strong>Debugging log</strong> of the communication, please see bellow how "
 "to obtain that.\n"
 msgstr ""
+"\n"
+"<strong>Felsökningslogg</strong> för kommunikationen. Se nedan hur du får "
+"fram den.\n"
 
 #: html/support/bugs.html:47
 msgid "Issue trackers for individiual projects:"
-msgstr ""
+msgstr "Felspårare för respektive projekt:"
 
 #: html/support/bugs.html:55
 msgid "Reporting Security Vulnerabilities"
-msgstr ""
+msgstr "Rapportera säkerhetssårbarheter"
 
 #: html/support/bugs.html:58
 msgid ""
@@ -2115,18 +2756,21 @@ msgid ""
 "Do not disclose security vulnerabilities in a public issue or discussion.\n"
 "Report them privately to the affected project on GitHub:\n"
 msgstr ""
+"\n"
+"Avslöja inte säkerhetssårbarheter i offentliga ärenden eller diskussioner.\n"
+"Rapportera dem privat till det berörda projektet på GitHub:\n"
 
 #: html/support/bugs.html:65
 msgid "Report a Gammu vulnerability privately"
-msgstr ""
+msgstr "Rapportera en sårbarhet i Gammu privat"
 
 #: html/support/bugs.html:66
 msgid "Report a python-gammu vulnerability privately"
-msgstr ""
+msgstr "Rapportera en sårbarhet i python-gammu privat"
 
 #: html/support/bugs.html:69
 msgid "Obtaining Debugging Log"
-msgstr ""
+msgstr "Hämta en felsökningslogg"
 
 #: html/support/bugs.html:72
 msgid ""
@@ -2136,6 +2780,10 @@ msgid ""
 "phone. As such it might contain your private data. Please make sure you\n"
 "do not include such data in the report.\n"
 msgstr ""
+"\n"
+"Felsökningsloggen innehåller en avskrift av kommunikationen mellan\n"
+"Gammu och telefonen. Den kan därför innehålla privata\n"
+"uppgifter. Se till att sådana uppgifter inte finns med i rapporten.\n"
 
 #: html/support/bugs.html:80
 msgid ""
@@ -2145,6 +2793,11 @@ msgid ""
 "either by command line (<code>gammu --debug textalldate --debug-file\n"
 "/tmp/gammu.log identify</code>) or using configuration file:\n"
 msgstr ""
+"\n"
+"För att få Gammu att skapa en felsökningslogg måste du ange det. Det\n"
+"kan du göra via kommandoraden (<code>gammu --debug textalldate --debug-file /"
+"tmp/gammu.log identify</code>)\n"
+"eller med konfigurationsfilen:\n"
 
 #: html/support/bugs.html:96
 msgid ""
@@ -2156,6 +2809,12 @@ msgid ""
 "running\n"
 "Wammu from Help menu.\n"
 msgstr ""
+"\n"
+"Wammu skapar automatiskt en felsökningslogg i den tillfälliga\n"
+"katalogen (<code>/tmp</code> på Unix, på Windows vanligen\n"
+"i mappen <code>Application Data</code> i din profil). Där\n"
+"sparas den om Wammu kraschar. Du kan också spara den\n"
+"aktuella felsökningsloggen från Hjälp-menyn medan Wammu körs.\n"
 
 #: html/support/bugs.html:106
 msgid ""
@@ -2164,10 +2823,14 @@ msgid ""
 "set\n"
 "<code>debuglevel</code> to 255:\n"
 msgstr ""
+"\n"
+"Loggningen i Gammu SMSD har flera nivåer. För att ta med alla meddelanden "
+"anger du\n"
+"<code>debuglevel</code> till 255:\n"
 
 #: html/support/bugs.html:123
 msgid "Troubleshooting Windows Service"
-msgstr ""
+msgstr "Felsöka Windows-tjänsten"
 
 #: html/support/bugs.html:126
 msgid ""
@@ -2183,12 +2846,21 @@ msgid ""
 "absolute\n"
 "(eg. path to configuraiton file).\n"
 msgstr ""
+"\n"
+"Om Gammu inte startar som Windows-tjänst (du får vanligen ”Error 1053:\n"
+"The service did not respond to the start or control request in a\n"
+"timely fashion”), kontrollera först SMSD-loggarna. Om de inte ger någon\n"
+"ledtråd kan du försöka starta SMSD manuellt med exakt samma parametrar\n"
+"som när du installerade tjänsten (utan -i). Kontrollera också att\n"
+"alla sökvägar är absoluta (t.ex. sökvägen till konfigurationsfilen).\n"
 
 #: html/support/bugs.html:137
 msgid ""
 "\n"
 "For example the command line can look like:\n"
 msgstr ""
+"\n"
+"Kommandoraden kan till exempel se ut så här:\n"
 
 #: html/support/bugs.html:147
 msgid ""
@@ -2197,10 +2869,13 @@ msgid ""
 "a\n"
 "service.\n"
 msgstr ""
+"\n"
+"Nu bör du kunna få fram fel från SMSD även om det inte går att starta som\n"
+"tjänst.\n"
 
 #: html/support/buy.html:4 html/support/buy.html:8
 msgid "Commercial Support for Wammu and Gammu"
-msgstr ""
+msgstr "Kommersiell support för Wammu och Gammu"
 
 #: html/support/buy.html:11
 msgid ""
@@ -2211,6 +2886,12 @@ msgid ""
 "you (basically it is technically impossible to get agreement from all\n"
 "contributors to change the license).\n"
 msgstr ""
+"\n"
+"Vill du använda Gammu i din kommersiella produkt? Det går\n"
+"bra så länge du följer licens- villkoren. Programvaran har\n"
+"licensen GNU General Public License version 2 och kan inte\n"
+"licensieras om för dig. Det är i praktiken tekniskt omöjligt\n"
+"att få alla bidragsgivare att enas om att ändra licensen.\n"
 
 #: html/support/buy.html:21
 msgid ""
@@ -2223,6 +2904,14 @@ msgid ""
 "at\n"
 "the email address on the <a href=\"/authors/\">authors page</a>.\n"
 msgstr ""
+"\n"
+"Vi kan dock erbjuda mer kvalificerad support för ditt program. För frågor\n"
+"som kan diskuteras offentligt kan du använda <a href=\"/support/community/\">"
+"communityforumet</a>.\n"
+"Om du vill diskutera ett kommersiellt projekt eller\n"
+"en känslig juridisk fråga privat kan du kontakta den nuvarande "
+"underhållaren\n"
+"via e-postadressen på <a href=\"/authors/\">sidan med författare</a>.\n"
 
 #: html/support/buy.html:31
 msgid ""
@@ -2232,6 +2921,10 @@ msgid ""
 "to\n"
 "match everybody needs.\n"
 msgstr ""
+"\n"
+"Vi erbjuder inga supportpaket till fast pris eftersom\n"
+"varje projekt är mycket olika. Det är bäst att komma\n"
+"överens om villkoren separat så att de passar allas behov.\n"
 
 #: html/support/buy.html:39
 msgid ""
@@ -2240,13 +2933,15 @@ msgid ""
 "also\n"
 "<a href=\"/donate/\">donate</a> some money to the project.\n"
 msgstr ""
+"\n"
+"Om du bara vill visa uppskattning för den kostnadsfria supporten kan du "
+"också\n"
+"<a href=\"/donate/\">donera</a> pengar till projektet.\n"
 
 # msgid "Not supported id: %s"
 #: html/support/community.html:4 html/support/community.html:8
-#, fuzzy
-#| msgid "Community supporter"
 msgid "Community Support for Wammu and Gammu"
-msgstr "Gemenskapsstödgivare"
+msgstr "Gemenskapens support för Wammu och Gammu"
 
 #: html/support/community.html:11
 #, python-format
@@ -2258,6 +2953,11 @@ msgid ""
 "a\n"
 "new one, as somebody might have already solved a similar problem.\n"
 msgstr ""
+"\n"
+"Använd <a href=\"%(url)s\">Gammus diskussionsforum på GitHub</a> för att\n"
+"ställa frågor, diskutera lösningar med andra i gemenskapen, dela\n"
+"erfarenheter eller föreslå idéer. Sök bland befintliga diskussioner\n"
+"innan du startar en ny. Någon kan redan ha löst ett liknande problem.\n"
 
 #: html/support/community.html:20
 msgid ""
@@ -2267,6 +2967,11 @@ msgid ""
 "vulnerabilities publicly; the bug-reporting page provides private reporting\n"
 "links for Gammu and python-gammu.\n"
 msgstr ""
+"\n"
+"Använd <a href=\"/support/bugs/\">projektets ärendehanterare</a>\n"
+"för fel och önskemål om nya funktioner. Publicera inte\n"
+"säkerhetssårbarheter öppet. På sidan för felrapportering finns\n"
+"länkar för privat rapportering till Gammu och python-gammu.\n"
 
 #: html/support/community.html:29
 msgid ""
@@ -2274,10 +2979,13 @@ msgid ""
 "For commercial support or a sensitive legal matter, see the\n"
 "<a href=\"/support/buy/\">private contact options</a>.\n"
 msgstr ""
+"\n"
+"För kommersiell support eller en känslig juridisk fråga\n"
+"finns <a href=\"/support/buy/\">privata kontaktvägar</a>.\n"
 
 #: html/support/index.html:4 html/support/index.html:10
 msgid "Support for Wammu and Gammu"
-msgstr ""
+msgstr "Support för Wammu och Gammu"
 
 #: html/support/index.html:13
 msgid ""
@@ -2290,6 +2998,11 @@ msgid ""
 "configuration\n"
 "issues and common situations are already covered.\n"
 msgstr ""
+"\n"
+"Gammu och Wammu är projekt för fri programvara. Du kan få viss\n"
+"hjälp från projektens gemenskap. En bra början är oftast\n"
+"<a href=\"/docs/\"><strong>dokumentationen</strong></a>, där många\n"
+"konfigurationsfrågor och vanliga situationer redan behandlas.\n"
 
 #: html/support/index.html:22
 msgid ""
@@ -2302,13 +3015,16 @@ msgid ""
 "bugs\n"
 "and do not write about problems only in phone database.\n"
 msgstr ""
+"\n"
+"Om du söker en lista över <strong>telefoner som stöds</strong> kan du titta\n"
+"i <a href=\"/phones/\"><strong>Gammus telefondatabas</strong></a>. Där kan\n"
+"du också dela med dig av dina erfarenheter. Om du har problem ska du dock\n"
+"rapportera dem som fel och inte bara skriva om dem i telefondatabasen.\n"
 
 # msgid "Not supported id: %s"
 #: html/support/index.html:30
-#, fuzzy
-#| msgid "Community supporter"
 msgid "Community Support"
-msgstr "Gemenskapsstödgivare"
+msgstr "Gemenskapens support"
 
 #: html/support/index.html:33
 msgid ""
@@ -2319,10 +3035,15 @@ msgid ""
 "a>.\n"
 "You can also use the forum to share ideas and experiences.\n"
 msgstr ""
+"\n"
+"Om <a href=\"/docs/\">dokumentationen</a> inte hjälper kan du fråga\n"
+"gemenskapen i <a href=\"/support/community/\"><strong>Gammus\n"
+"diskussionsforum</strong></a>. Där kan du också dela idéer och "
+"erfarenheter.\n"
 
 #: html/support/index.html:40
 msgid "Reporting Bugs"
-msgstr ""
+msgstr "Rapportera fel"
 
 #: html/support/index.html:43
 msgid ""
@@ -2334,10 +3055,20 @@ msgid ""
 "bug, such as debug logs. Security vulnerabilities in Gammu or python-gammu\n"
 "should be <a href=\"/support/bugs/\">reported privately</a>.\n"
 msgstr ""
+"\n"
+"Om du tror att du har hittat ett fel eller vill föreslå en ny funktion kan "
+"du\n"
+"använda <a href=\"/support/bugs/\"><strong>felspåraren</strong></a> för att "
+"rapportera\n"
+"det. Beskriv problemet så noggrant som möjligt och bifoga information som\n"
+"behövs för att återskapa det, till exempel felsökningsloggar. "
+"Säkerhetssårbarheter\n"
+"i Gammu eller python-gammu ska <a href=\"/support/bugs/\">rapporteras "
+"privat</a>.\n"
 
 #: html/support/index.html:52
 msgid "Commercial Support"
-msgstr ""
+msgstr "Kommersiell support"
 
 #: html/support/index.html:55
 msgid ""
@@ -2346,10 +3077,14 @@ msgid ""
 "getting a better level of support. See how to\n"
 "<a href=\"/support/buy/\">contact the maintainer</a>.\n"
 msgstr ""
+"\n"
+"Om du använder Gammu i en verksamhet kanske du vill\n"
+"ha mer kvalificerad support. Så här kan du\n"
+"<a href=\"/support/buy/\">kontakta underhållaren</a>.\n"
 
 #: html/tools/countries.html:4 html/tools/countries.html:8
 msgid "GSM countries list from Gammu"
-msgstr ""
+msgstr "Lista över GSM-länder från Gammu"
 
 #: html/tools/countries.html:11
 msgid ""
@@ -2358,6 +3093,11 @@ msgid ""
 "can\n"
 "see some bug here, please <a href=\"/support/bugs/\">report it</a>.\n"
 msgstr ""
+"\n"
+"Listan innehåller de GSM-länder som för närvarande finns definierade i "
+"Gammu.\n"
+"Om du ser något fel här kan du <a href=\"/support/bugs/\">rapportera det</a>"
+".\n"
 
 #: html/tools/countries.html:18
 msgid "Country code"
@@ -2369,7 +3109,7 @@ msgstr "Landsnamn"
 
 #: html/tools/index.html:4 html/tools/index.html:8
 msgid "Tools for Wammu and Gammu"
-msgstr ""
+msgstr "Verktyg för Wammu och Gammu"
 
 #: html/tools/index.html:11
 msgid ""
@@ -2378,10 +3118,13 @@ msgid ""
 "with\n"
 "GSM phones in general, not only when using Gammu/Wammu.\n"
 msgstr ""
+"\n"
+"Här finns olika verktyg som kan vara användbara när du arbetar med GSM-\n"
+"telefoner i allmänhet, även utan Gammu/Wammu.\n"
 
 #: html/tools/index.html:17
 msgid "PDU decoding/encoding"
-msgstr ""
+msgstr "Avkodning och kodning av PDU"
 
 #: html/tools/index.html:20
 msgid ""
@@ -2389,26 +3132,31 @@ msgid ""
 "The SMS messages are transfered in the network encoded in PDU encoding.\n"
 "Following tools allow you to decode or encode PDU into human readable form.\n"
 msgstr ""
+"\n"
+"SMS-meddelanden överförs i nätet i PDU-kodat format.\n"
+"Med följande verktyg kan du avkoda PDU till läsbar text eller koda text till "
+"PDU.\n"
 
 #: html/tools/index.html:29
 msgid "Useful for creating PDU data, which you can then submit to the phone."
 msgstr ""
+"Användbart för att skapa PDU-data som du sedan kan skicka till telefonen."
 
 #: html/tools/index.html:32
 msgid "Useful for decoding PDU data, which you might get from your phone."
-msgstr ""
+msgstr "Användbart för att avkoda PDU-data som du har hämtat från telefonen."
 
 #: html/tools/index.html:36
 msgid "Other tools"
-msgstr ""
+msgstr "Andra verktyg"
 
 #: html/tools/index.html:39
 msgid "List of GSM codes for countries"
-msgstr ""
+msgstr "Lista över GSM-landskoder"
 
 #: html/tools/index.html:40
 msgid "List of GSM codes for networks"
-msgstr ""
+msgstr "Lista över GSM-nätkoder"
 
 #: html/tools/index.html:44
 msgid ""
@@ -2416,10 +3164,13 @@ msgid ""
 "Do you miss some functionality here? Don't hesitate and contact us on\n"
 "the <a href=\"/support/community/\">community forum</a> with your idea.\n"
 msgstr ""
+"\n"
+"Saknar du någon funktion här? Kontakta oss gärna med din idé i\n"
+"<a href=\"/support/community/\">communityforumet</a>.\n"
 
 #: html/tools/networks.html:4 html/tools/networks.html:8
 msgid "GSM networks list from Gammu"
-msgstr ""
+msgstr "Lista över GSM-nätverk från Gammu"
 
 #: html/tools/networks.html:11
 msgid ""
@@ -2428,36 +3179,40 @@ msgid ""
 "can\n"
 "see some bug here, please <a href=\"/support/bugs/\">report it</a>.\n"
 msgstr ""
+"\n"
+"Listan innehåller de GSM-nät som för närvarande finns definierade i Gammu.\n"
+"Om du ser något fel här kan du <a href=\"/support/bugs/\">rapportera det</a>"
+".\n"
 
 #: html/tools/networks.html:18
 msgid "Network code"
-msgstr ""
+msgstr "Nätverkskod"
 
 #: html/tools/networks.html:18
 msgid "Network name"
-msgstr ""
+msgstr "Nätverksnamn"
 
 #: html/tools/pdudecode.html:5 html/tools/pdudecode.html:11
 msgid "PDU decoder using Gammu"
-msgstr ""
+msgstr "PDU-avkodare med Gammu"
 
 #: html/tools/pdudecode.html:17 html/tools/pduencode.html:17
 msgid "Go"
-msgstr ""
+msgstr "Gå"
 
 #: html/tools/pdudecode.html:23
 msgid "PDU Decoding Result"
-msgstr ""
+msgstr "Resultat av PDU-avkodning"
 
 #: html/tools/pdudecode.html:25 html/tools/pdudecode.html:56
 #: html/tools/pduencode.html:25
 #, python-format
 msgid "Message number %(id)s"
-msgstr ""
+msgstr "Meddelandenummer %(id)s"
 
 #: html/tools/pdudecode.html:27
 msgid "Decoding failed with error:"
-msgstr ""
+msgstr "Avkodningen misslyckades med felet:"
 
 #: html/tools/pdudecode.html:34 html/tools/pdudecode.html:36 tools/forms.py:16
 msgid "Text"
@@ -2465,15 +3220,15 @@ msgstr "Text"
 
 #: html/tools/pdudecode.html:39
 msgid "UDH type"
-msgstr ""
+msgstr "UDH-typ"
 
 #: html/tools/pdudecode.html:40
 msgid "UDH header"
-msgstr ""
+msgstr "UDH-huvud"
 
 #: html/tools/pdudecode.html:41
 msgid "Message part"
-msgstr ""
+msgstr "Meddelandedel"
 
 #: html/tools/pdudecode.html:43
 msgid "SMSC"
@@ -2489,11 +3244,11 @@ msgstr "Typ"
 
 #: html/tools/pdudecode.html:46
 msgid "Message Reference"
-msgstr ""
+msgstr "Meddelandereferens"
 
 #: html/tools/pdudecode.html:54
 msgid "SMS Data Decoding Result"
-msgstr ""
+msgstr "Resultat av avkodning av SMS-data"
 
 #: html/tools/pdudecode.html:67
 msgid "MMS indicator"
@@ -2521,19 +3276,19 @@ msgstr "Bitmapp"
 
 #: html/tools/pdudecode.html:75
 msgid "Bitmaps"
-msgstr ""
+msgstr "Bitmappsbilder"
 
 #: html/tools/pduencode.html:5 html/tools/pduencode.html:11
 msgid "PDU encoder using Gammu"
-msgstr ""
+msgstr "PDU-kodare med Gammu"
 
 #: html/tools/pduencode.html:23
 msgid "PDU data"
-msgstr ""
+msgstr "PDU-data"
 
 #: html/wammu.html:15
 msgid "Wammu is not currently maintained."
-msgstr ""
+msgstr "Wammu underhålls för närvarande inte."
 
 #: html/wammu.html:17
 msgid ""
@@ -2542,6 +3297,9 @@ msgid ""
 "releases. This page and the downloads are retained for users of older "
 "systems.\n"
 msgstr ""
+"\n"
+"Det fungerar inte med aktuella versioner av Python eller python-gammu.\n"
+"Sidan och nedladdningarna finns kvar för användare med äldre system.\n"
 
 #: html/wammu.html:27
 msgid ""
@@ -2550,52 +3308,65 @@ msgid ""
 "<a href=\"/libgammu/\">libGammu</a> and wxPython. It was designed to run on\n"
 "Linux, Windows and other platforms. Its historical feature set includes:\n"
 msgstr ""
+"\n"
+"Wammu är ett grafiskt program för telefonhantering byggt med\n"
+"<a href=\"/libgammu/\">libGammu</a> och wxPython. Det var avsett för\n"
+"Linux, Windows och andra plattformar. Tidigare hade det följande "
+"funktioner:\n"
 
 #: html/wammu.html:35
 msgid ""
 "complete support (can read/edit/delete/copy) for contacts, todo, calendar"
 msgstr ""
+"Fullständigt stöd för att läsa, redigera, ta bort och kopiera kontakter, "
+"uppgifter och kalenderposter"
 
 #: html/wammu.html:36
 msgid "can read/create/save/send/backup smses"
-msgstr ""
+msgstr "Kan läsa, skapa, spara, skicka och säkerhetskopiera SMS"
 
 #: html/wammu.html:37
 msgid "sending files to phone (OBEX and Sony Ericsson phones only)"
-msgstr ""
+msgstr "Skicka filer till telefonen (endast OBEX och Sony Ericsson-telefoner)"
 
 #: html/wammu.html:38
 msgid ""
 "sms composer for multi part smses (currently only text and predefined bitmap/"
 "sound can be edited)"
 msgstr ""
+"SMS-redigerare för flerdelade SMS (för närvarande kan endast text och "
+"fördefinierade bitmappsbilder och ljud redigeras)"
 
 #: html/wammu.html:39
 msgid "display message including pictures and ringtones playback"
-msgstr ""
+msgstr "Visa meddelanden med bilder och spela upp ringsignaler"
 
 #: html/wammu.html:40
 msgid ""
 "support for backup and import in various formats (vCard, vCalendar, vTodo, "
 "iCalendar, gammu own backup,…)"
 msgstr ""
+"Stöd för säkerhetskopiering och import i flera format (vCard, vCalendar, "
+"vTodo, iCalendar, Gammus eget säkerhetskopieringsformat …)"
 
 #: html/wammu.html:41
 msgid ""
 "export messages to mail (IMAP4, maildir and mailbox storages are supported)"
 msgstr ""
+"Exportera meddelanden till e-post (lagring i IMAP4, Maildir och Mailbox "
+"stöds)"
 
 #: html/wammu.html:42
 msgid "searching for phone"
-msgstr ""
+msgstr "Söka efter telefon"
 
 #: html/wammu.html:43
 msgid "translated into several languages"
-msgstr ""
+msgstr "Översatt till flera språk"
 
 #: html/wammu.html:44
 msgid "rated as best on many software servers"
-msgstr ""
+msgstr "Har fått högsta betyg på flera programvarusajter"
 
 #: html/wammu.html:51
 msgid ""
@@ -2605,6 +3376,11 @@ msgid ""
 "packages,\n"
 "where still available, may only work on older systems.\n"
 msgstr ""
+"\n"
+"Äldre källkodspaket och binärfiler för Windows finns kvar på\n"
+"<a href=\"/download/wammu/\">Wammus nedladdningssida</a>. "
+"Distributionspaket\n"
+"som fortfarande finns kan fungera enbart på äldre system.\n"
 
 #: html/wammu.html:60
 msgid ""
@@ -2613,6 +3389,9 @@ msgid ""
 "in\n"
 "the wammu manual page included with the application.\n"
 msgstr ""
+"\n"
+"Wammu har begränsad dokumentation. Kommandoradsparametrarna beskrivs i\n"
+"man-sidan för wammu som följer med programmet.\n"
 
 #: html/wammu.html:75
 msgid ""
@@ -2621,6 +3400,9 @@ msgid ""
 "but\n"
 "issues are not actively triaged:\n"
 msgstr ""
+"\n"
+"Källkoden och den äldre felspåraren finns kvar på GitHub, men\n"
+"ärenden prioriteras inte längre löpande:\n"
 
 #: html/wammu_feedback.html:3
 msgid "Thank you for using Wammu"
@@ -2634,6 +3416,11 @@ msgid ""
 "available for historical context, but new features and fixes should not be\n"
 "expected.\n"
 msgstr ""
+"\n"
+"Wammu underhålls inte längre aktivt. Dess\n"
+"<a href=\"https://github.com/gammu/wammu/issues\">felspårare</a>\n"
+"finns kvar som historisk referens, men du bör\n"
+"inte förvänta dig nya funktioner eller rättningar.\n"
 
 #: html/wammu_feedback.html:14
 msgid ""
@@ -2641,6 +3428,9 @@ msgid ""
 "You are also welcome to share experiences with your phone in <a\n"
 "href=\"/phones/\">Gammu phone database</a> if you already haven't done so.\n"
 msgstr ""
+"\n"
+"Du får också gärna dela dina erfarenheter av telefonen i <a\n"
+"href=\"/phones/\">Gammus telefondatabas</a> om du inte redan har gjort det.\n"
 
 #: html/wammu_feedback.html:22
 #, python-format
@@ -2649,18 +3439,21 @@ msgid ""
 "You are using an older version. The newest available legacy release is\n"
 "<a href=\"%(url)s\">%(version)s</a>.\n"
 msgstr ""
+"\n"
+"Du använder en äldre version. Den senaste tillgängliga äldre utgåvan är\n"
+"<a href=\"%(url)s\">%(version)s</a>.\n"
 
 #: news/feeds.py:20
 msgid "Updates about Wammu and Gammu programs."
-msgstr ""
+msgstr "Uppdateringar om programmen Wammu och Gammu."
 
 #: phonedb/charts.py:40
 msgid "Approved records"
-msgstr ""
+msgstr "Godkända poster"
 
 #: phonedb/charts.py:41
 msgid "Total records"
-msgstr ""
+msgstr "Totalt antal poster"
 
 #: phonedb/feeds.py:17
 msgid "Gammu Phone Database"
@@ -2668,29 +3461,29 @@ msgstr "Gammus telefondatabas"
 
 #: phonedb/feeds.py:20
 msgid "Gammu phone database updates."
-msgstr ""
+msgstr "Uppdateringar av Gammus telefondatabas."
 
 #: phonedb/forms.py:11
 msgid "Search text"
-msgstr ""
+msgstr "Söktext"
 
 #: phonedb/forms.py:13 phonedb/forms.py:38
 msgid "Features"
-msgstr ""
+msgstr "Funktioner"
 
 #: phonedb/forms.py:25
 #, python-format
 msgid "%(description)s [<a href=\"%(url)s\">Link</a>]"
-msgstr ""
+msgstr "%(description)s [<a href=\"%(url)s\">Länk</a>]"
 
 #: phonedb/forms.py:40 phonedb/models.py:112
 msgid "Features which are working in Gammu."
-msgstr ""
+msgstr "Funktioner som fungerar i Gammu."
 
 #: phonedb/forms.py:64
 #, python-format
 msgid "%(description)s (%(name)s)"
-msgstr ""
+msgstr "%(description)s (%(name)s)"
 
 #: phonedb/models.py:21
 msgid "Use [at] and [dot]"
@@ -2710,11 +3503,11 @@ msgstr "Infoga NOSPAM på slumpmässig position"
 
 #: phonedb/models.py:28
 msgid "Draft"
-msgstr ""
+msgstr "Utkast"
 
 #: phonedb/models.py:30
 msgid "Deleted"
-msgstr ""
+msgstr "Borttagen"
 
 #: phonedb/models.py:34
 msgid "Phone information"
@@ -2730,11 +3523,11 @@ msgstr "MMS"
 
 #: phonedb/models.py:37
 msgid "Basic phonebook functions (name and phone number)"
-msgstr ""
+msgstr "Grundläggande telefonboksfunktioner (namn och telefonnummer)"
 
 #: phonedb/models.py:39
 msgid "Enhanced phonebook entries (eg. several numbers per entry)"
-msgstr ""
+msgstr "Utökade telefonboksposter (t.ex. flera nummer per post)"
 
 #: phonedb/models.py:41
 msgid "Calendar entries"
@@ -2763,23 +3556,23 @@ msgstr "Ringsignaler"
 #: phonedb/models.py:90
 #, python-format
 msgid "Phone name should not include vendor name: %s"
-msgstr ""
+msgstr "Telefonens namn ska inte innehålla tillverkarens namn: %s"
 
 #: phonedb/models.py:99
 msgid "Phone name, please exclude vendor name."
-msgstr ""
+msgstr "Ange telefonens namn utan tillverkarens namn."
 
 #: phonedb/models.py:107
 msgid "Connection used in Gammu configuration."
-msgstr ""
+msgstr "Anslutning som används i Gammus konfiguration."
 
 #: phonedb/models.py:118
 msgid "Model used in Gammu configuration, usually empty."
-msgstr ""
+msgstr "Modell som används i Gammus konfiguration, vanligen tom."
 
 #: phonedb/models.py:123
 msgid "Gammu version where you tested this phone."
-msgstr ""
+msgstr "Gammu-versionen som du testade telefonen med."
 
 #: phonedb/models.py:128
 msgid ""
@@ -2787,30 +3580,33 @@ msgid ""
 "href=\"http://daringfireball.net/projects/markdown/syntax\">markdown markup</"
 "a>."
 msgstr ""
+"Eventuella anteckningar om telefonen och Gammus stöd för den. Du kan använda "
+"<a href=\"http://daringfireball.net/projects/markdown/syntax\">Markdown-"
+"markup</a>."
 
 #: phonedb/models.py:137
 msgid "Please choose how will be email handled in next field."
-msgstr ""
+msgstr "Välj hur e-postadressen ska hanteras i nästa fält."
 
 #: phonedb/views.py:35
 msgid "Gammu Phone Database Feed (RSS)"
-msgstr ""
+msgstr "Gammus telefondatabas, flöde (RSS)"
 
 #: phonedb/views.py:40
 msgid "Gammu Phone Database Feed (Atom)"
-msgstr ""
+msgstr "Gammus telefondatabas, flöde (Atom)"
 
 #: phonedb/views.py:439
 msgid "Phone record has been created."
-msgstr ""
+msgstr "Telefonposten har skapats."
 
 #: tools/forms.py:8
 msgid "PDU text"
-msgstr ""
+msgstr "PDU-text"
 
 #: tools/forms.py:11
 msgid "You can provide more messages, each on separate line."
-msgstr ""
+msgstr "Du kan ange flera meddelanden, ett per rad."
 
 #: tools/forms.py:21
 msgid "Unicode"
@@ -2826,11 +3622,11 @@ msgstr "SMSC-nummer"
 
 #: wammu/context_processors.py:76
 msgid "Gammu and Wammu News Feed (RSS)"
-msgstr ""
+msgstr "Nyhetsflöde för Gammu och Wammu (RSS)"
 
 #: wammu/context_processors.py:81
 msgid "Gammu and Wammu News Feed (Atom)"
-msgstr ""
+msgstr "Nyhetsflöde för Gammu och Wammu (Atom)"
 
 #~ msgid "Gammu on Google+"
 #~ msgstr "Gammu på Google+"
