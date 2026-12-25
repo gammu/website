@@ -8,7 +8,7 @@ test = ["coverage==7.18.0"]
 dependencies = [
   "django==6.1.4",
   "granian==2.8.10",
-  "markdown==3.11.4",
+  "markdown==3.11.5",
   "pillow==13.0.0",
   "psycopg[binary]==3.3.11",
   "python-gammu==3.5.2",
