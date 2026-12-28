@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: Wammu website\n"
 "Report-Msgid-Bugs-To: gammu-users@lists.sourceforge.net\n"
 "POT-Creation-Date: 2026-07-29 14:35+0200\n"
-"PO-Revision-Date: 2026-08-06 20:04+0000\n"
-"Last-Translator: Andi Chandler <andi@gowling.com>\n"
+"PO-Revision-Date: 2026-12-28 03:20+0000\n"
+"Last-Translator: Andi Chandler <andibing@users.noreply.hosted.weblate.org>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "gammu/website/en_GB/>\n"
 "Language: en_GB\n"
@@ -17,19 +17,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: downloads/models.py:27
-#, fuzzy
-#| msgid "Source"
 msgid "Source code"
-msgstr "Source"
+msgstr "Source code"
 
 #: downloads/models.py:28
-#, fuzzy
-#| msgid "Windows binary"
 msgid "Windows binaries"
-msgstr "Windows binary"
+msgstr "Windows binaries"
 
 #: downloads/models.py:146
 #, python-format
@@ -170,25 +166,20 @@ msgid "Website of Gammu and Wammu, the software for managing GSM cell phones."
 msgstr "Website of Gammu and Wammu, the software for managing GSM cell phones."
 
 #: html/base.html:35
-#, fuzzy
-#| msgid "Website Content"
 msgid "Skip to content"
-msgstr "Website Content"
+msgstr "Skip to content"
 
 #: html/base.html:41
-#, fuzzy
 msgid "Gammu and Wammu"
-msgstr "Wammu and Gammu"
+msgstr "Gammu and Wammu"
 
 #: html/base.html:47
 msgid "Menu"
-msgstr ""
+msgstr "Menu"
 
 #: html/base.html:49
-#, fuzzy
-#| msgid "Navigation"
 msgid "Primary navigation"
-msgstr "Navigation"
+msgstr "Primary navigation"
 
 #: html/base.html:53
 msgid "Family"
@@ -207,10 +198,8 @@ msgid "Overview"
 msgstr "Overview"
 
 #: html/base.html:69
-#, fuzzy
-#| msgid "Community supporter"
 msgid "Community"
-msgstr "Community supporter"
+msgstr "Community"
 
 #: html/base.html:70
 msgid "Reporting bugs"
@@ -229,18 +218,16 @@ msgid "Download"
 msgstr "Download"
 
 #: html/base.html:79
-#, fuzzy
 msgid "All downloads"
-msgstr "Downloads"
+msgstr "All downloads"
 
 #: html/base.html:80 html/downloads/index.html:25
 msgid "Download Gammu"
 msgstr "Download Gammu"
 
 #: html/base.html:81 html/downloads/index.html:32
-#, fuzzy
 msgid "Download python-gammu"
-msgstr "Download Gammu"
+msgstr "Download python-gammu"
 
 #: html/base.html:82 html/downloads/index.html:39
 msgid "Download Wammu"
@@ -367,30 +354,17 @@ msgstr "Close"
 
 #: html/base.html:203
 msgid "Previous"
-msgstr ""
+msgstr "Previous"
 
 #: html/base.html:206
 msgid "Next"
-msgstr ""
+msgstr "Next"
 
 #: html/contribute/code.html:4 html/contribute/code.html:8
 msgid "Coding for Wammu and Gammu"
 msgstr "Coding for Wammu and Gammu"
 
 #: html/contribute/code.html:11
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Gammu is written in C and Wammu in <a\n"
-#| "href=\"http://www.python.org/\">Python</a>, so you will need knowledge of "
-#| "one of\n"
-#| "these languages to contribute code directly to the project. You will "
-#| "probably\n"
-#| "use some parts of <a href=\"/docs/devel/\">developer documentation</a> "
-#| "to\n"
-#| "understand the code. If you want to know what is planned to happen in "
-#| "Gammu\n"
-#| "and Wammu, please check the <a href=\"/docs/roadmap/\">roadmap</a>.\n"
 msgid ""
 "\n"
 "Gammu is written in C and Wammu in <a\n"
@@ -404,7 +378,7 @@ msgid ""
 msgstr ""
 "\n"
 "Gammu is written in C and Wammu in <a\n"
-"href=\"http://www.python.org/\">Python</a>, so you will need knowledge of "
+"href=\"https://www.python.org/\">Python</a>, so you will need knowledge of "
 "one of\n"
 "these languages to contribute code directly to the project. You will "
 "probably\n"
@@ -417,13 +391,6 @@ msgid "Version Control System"
 msgstr "Version Control System"
 
 #: html/contribute/code.html:24
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "We currently use <a href=\"http://git-scm.com/\">Git</a> as a version "
-#| "control\n"
-#| "system. It allows you create own local branch, develop the code and then\n"
-#| "submit us patches or merge request for the changes.\n"
 msgid ""
 "\n"
 "We currently use <a href=\"https://git-scm.com/\">Git</a> as a version "
@@ -432,22 +399,12 @@ msgid ""
 "submit us patches or merge request for the changes.\n"
 msgstr ""
 "\n"
-"We currently use <a href=\"http://git-scm.com/\">Git</a> as a version "
+"We currently use <a href=\"https://git-scm.com/\">Git</a> as a version "
 "control\n"
 "system. It allows you create own local branch, develop the code and then\n"
 "submit us patches or merge request for the changes.\n"
 
 #: html/contribute/code.html:32
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "The Git repositories are being hosted on <a\n"
-#| "href=\"http://github.com/\">Github</a> service, in the\n"
-#| "<a href=\"http://github.com/gammu/\">Gammu</a> project. You can browse "
-#| "the code\n"
-#| "on their site or just clone the repository and investigate it locally. "
-#| "To\n"
-#| "clone Wammu and Gammu sources, use following commands:\n"
 msgid ""
 "\n"
 "The Git repositories are being hosted on <a\n"
@@ -459,20 +416,13 @@ msgid ""
 msgstr ""
 "\n"
 "The Git repositories are being hosted on <a\n"
-"href=\"http://github.com/\">Github</a> service, in the\n"
-"<a href=\"http://github.com/gammu/\">Gammu</a> project. You can browse the "
+"href=\"https://github.com/\">Github</a> service, in the\n"
+"<a href=\"https://github.com/gammu/\">Gammu</a> project. You can browse the "
 "code\n"
 "on their site or just clone the repository and investigate it locally. To\n"
 "clone Wammu and Gammu sources, use following commands:\n"
 
 #: html/contribute/code.html:56
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Instructions for building and installing are included in file\n"
-#| "<code>INSTALL</code> in both Gammu and Wammu. For compiling Gammu you "
-#| "need to\n"
-#| "have <a href=\"http://www.cmake.org/\">CMake</a>.\n"
 msgid ""
 "\n"
 "Instructions for building and installing are included in file\n"
@@ -484,7 +434,7 @@ msgstr ""
 "Instructions for building and installing are included in file\n"
 "<code>INSTALL</code> in both Gammu and Wammu. For compiling Gammu you need "
 "to\n"
-"have <a href=\"http://www.cmake.org/\">CMake</a>.\n"
+"have <a href=\"https://www.cmake.org/\">CMake</a>.\n"
 
 #: html/contribute/code.html:63
 msgid "Code Snapshots"
@@ -514,6 +464,13 @@ msgid ""
 "feature\n"
 "requests.\n"
 msgstr ""
+"\n"
+"The easiest way to submit a change is a pull request to the corresponding\n"
+"GitHub repository. If you want to discuss an approach before writing code,\n"
+"start a topic in the <a href=\"/support/community/\">community forum</a>.\n"
+"Use the <a href=\"/support/bugs/\">bug tracker</a> for bug reports and "
+"feature\n"
+"requests.\n"
 
 #: html/contribute/code.html:84
 msgid "Testing"
@@ -658,14 +615,6 @@ msgid "Publicity for Wammu and Gammu"
 msgstr "Publicity for Wammu and Gammu"
 
 #: html/contribute/publicity.html:11
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Publicity is vital for any project. If nobody would know about the "
-#| "project,\n"
-#| "nobody would use it. So spreading word about Gammu and Wammu might help a "
-#| "lot\n"
-#| "to gain new users and developers. \n"
 msgid ""
 "\n"
 "Publicity is vital for any project. If nobody would know about the project,\n"
@@ -677,7 +626,7 @@ msgstr ""
 "Publicity is vital for any project. If nobody would know about the project,\n"
 "nobody would use it. So spreading word about Gammu and Wammu might help a "
 "lot\n"
-"to gain new users and developers. \n"
+"to gain new users and developers.\n"
 
 #: html/contribute/publicity.html:19
 msgid ""
@@ -1650,11 +1599,15 @@ msgid ""
 "development\n"
 "environment for your platform, Gammu and Python.\n"
 msgstr ""
+"\n"
+"You are downloading python-gammu source code. To compile it you need some "
+"development\n"
+"environment for your platform, Gammu and Python.\n"
 
 #: html/downloads/programs/python-gammu-source.html:9
 #: html/downloads/programs/python-gammu-win32.html:9 html/python-gammu.html:35
 msgid "The easiest way to install it is using pip:"
-msgstr ""
+msgstr "The easiest way to install it is using pip:"
 
 #: html/downloads/programs/python-gammu-win32.html:3
 msgid ""
@@ -1664,6 +1617,11 @@ msgid ""
 "installer only (.exe), just choose the version matching Python version you "
 "use.\n"
 msgstr ""
+"\n"
+"You are downloading python-gammu binaries for Windows. The current versions "
+"are available as\n"
+"installer only (.exe), just choose the version matching Python version you "
+"use.\n"
 
 #: html/downloads/programs/wammu-source.html:3
 #, fuzzy
@@ -3313,10 +3271,8 @@ msgstr ""
 "and do not write about problems only in phone database.\n"
 
 #: html/support/index.html:30
-#, fuzzy
-#| msgid "Community supporter"
 msgid "Community Support"
-msgstr "Community supporter"
+msgstr "Community Support"
 
 #: html/support/index.html:33
 msgid ""
