@@ -9,7 +9,7 @@ dependencies = [
   "django==6.1.4",
   "granian==3.0.0",
   "markdown==3.11.5",
-  "pillow==13.0.0",
+  "pillow==13.1.0",
   "psycopg[binary]==3.3.11",
   "python-gammu==3.5.2",
   "rollbar==1.5.0"
